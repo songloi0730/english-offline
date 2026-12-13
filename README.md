@@ -35,9 +35,18 @@ python -I build/build.py --check   # kiểm tra cú pháp nội dung tự soạn
 python -I build/build.py           # ghi dist/HocTiengAnh-v1.0.YYMMDD.html
 ```
 
+Kiểm tra lại sau khi đổi nguồn hoặc thuật toán (chỉ đọc, ghi báo cáo vào `data/_gen/`):
+
+```
+python -I build/kiem_nghia.py --cap 1-6   # nghĩa đầu không khớp nghĩa phổ biến theo ECDICT→CVDICT / Wiktionary
+python -I build/kiem_ipa.py --cap 1-6     # phiên âm khác ipa-dict en_UK (âm hoặc trọng âm)
+```
+
+Thấy sai thì sửa ở `data/nghia-chinh.tsv` / `data/ipa-sua.tsv` rồi build lại. Dự án dùng git (chỉ commit mã + dữ liệu tự soạn; `_src/`, `dist/`, `data/_gen/` không commit).
+
 Từ điển Anh–Việt OVDP dùng chung với `../tu-dien-offline/_src/stardict-vi-master/en-vi/`; thuật ngữ xưởng đọc từ `../tu-dien-offline/data/thuat-ngu-*.tsv`.
 
-Sửa nội dung: `data/ngu-phap.tsv`, `data/mau-cau-xuong.tsv`, `data/bai-doc/{a1,a2,b1,b2,c1}*.txt` (tên file bắt đầu bằng cấp; thêm bài vào file `_2`…) (`@@ Tiêu đề Anh | Tiêu đề Việt`, các đoạn Anh, dòng `==`, các đoạn Việt – số đoạn phải bằng nhau), `data/de-luyen/*.txt` (`### đề`, `S: phần`, `P: đoạn văn`, `Q: câu | A | B | C | D => X // giải thích`; viết đáp án đúng ở A cũng được vì phương án được xáo khi làm – **mỗi câu chỉ được một đáp án đúng**), `data/ho-tu.tsv` (động từ | danh từ | tính từ | trạng từ | ghi chú, nhiều dạng cách bằng "/"), `data/luyen-tu-loai.txt` (`câu ------- | đúng | nhiễu | nhiễu | nhiễu // giải thích`), `data/goc-tu.tsv` (khoá trong ECDICT `wordroot.txt` | nhóm | nghĩa | mẹo | ví dụ thêm), `data/gioi-tu.tsv` (ví dụ có đúng một `[đáp án]`, nhiều đáp án đúng viết `[a/b]`), `data/so-don-vi.tsv`, `data/phat-am/` (`am.tsv`, `cap-am.tsv`, `tu-hay-sai.tsv`, `bai-hoc.txt` – cú pháp ghi ở đầu file), `data/cau-thong-dung.tsv` (nhóm | cụm | nghĩa | dịch sát chữ | ví dụ | dịch | sắc thái), `data/nghia-chinh.tsv` (sửa tay nghĩa chính khi nghĩa tự động sai – ghi đè), `data/ipa-sua.tsv` (sửa tay phiên âm sai, nhiều cách đọc cách bằng ", "), `data/nghia-bo-sung.tsv` (nghĩa cho từ CEFR mà từ điển nguồn thiếu), `data/tu-bo-sung.tsv` (từ để tra khi bấm trong bài).
+Sửa nội dung: `data/ngu-phap.tsv`, `data/mau-cau-xuong.tsv`, `data/bai-doc/{a1,a2,b1,b2,c1}*.txt` (tên file bắt đầu bằng cấp; thêm bài vào file `_2`…) (`@@ Tiêu đề Anh | Tiêu đề Việt`, các đoạn Anh, dòng `==`, các đoạn Việt – số đoạn phải bằng nhau), `data/de-luyen/*.txt` (`### đề`, `S: phần`, `P: đoạn văn`, `Q: câu | A | B | C | D => X // giải thích`; viết đáp án đúng ở A cũng được vì phương án được xáo khi làm – **mỗi câu chỉ được một đáp án đúng**), `data/ho-tu.tsv` (động từ | danh từ | tính từ | trạng từ | ghi chú, nhiều dạng cách bằng "/"), `data/luyen-tu-loai.txt` (`câu ------- | đúng | nhiễu | nhiễu | nhiễu // giải thích`), `data/goc-tu.tsv` (khoá trong ECDICT `wordroot.txt` | nhóm | nghĩa | mẹo | ví dụ thêm), `data/gioi-tu.tsv` (ví dụ có đúng một `[đáp án]`, nhiều đáp án đúng viết `[a/b]`), `data/so-don-vi.tsv`, `data/phat-am/` (`am.tsv`, `cap-am.tsv`, `tu-hay-sai.tsv`, `bai-hoc.txt` – cú pháp ghi ở đầu file), `data/cau-thong-dung.tsv` (nhóm | cụm | nghĩa | dịch sát chữ | ví dụ | dịch | sắc thái), `data/nghia-chinh.tsv` (sửa tay nghĩa chính khi nghĩa tự động sai – ghi đè), `data/nghia-da-soat.txt` (từ `kiem_nghia.py` đánh dấu nhưng đã xem tay thấy ổn – lần kiểm sau bỏ qua), `data/ipa-sua.tsv` (sửa tay phiên âm sai, nhiều cách đọc cách bằng ", "), `data/nghia-bo-sung.tsv` (nghĩa cho từ CEFR mà từ điển nguồn thiếu), `data/tu-bo-sung.tsv` (từ để tra khi bấm trong bài).
 
 ## Nguồn dữ liệu và quyết định
 
@@ -49,6 +58,9 @@ Sửa nội dung: `data/ngu-phap.tsv`, `data/mau-cau-xuong.tsv`, `data/bai-doc/{
 | ECDICT (skywind3000) | ✅ phiên âm, dạng biến đổi, tần suất, danh sách tiền tố/hậu tố/gốc (`wordroot.txt`, giải thích tiếng Anh → tự dịch 142 mục); thứ tự nghĩa tiếng Trung dùng để biết nghĩa nào phổ biến (không hiện tiếng Trung) | MIT. Phiên âm kiểu cũ (ei, i, ɔ) đổi sang IPA thông dụng bằng `modern_ipa`; ký hiệu riêng/lỗi mã hoá của cột phonetic sửa trong `clean_raw_ipa` (`^`=ɡ, `\\`=ɜ, `j` trước phụ âm=ʊ, `(r)`, `;`…), dấu `,`/`.` phân biệt trọng âm phụ với hai cách đọc trong `split_ipa_alts` |
 | CVDICT (Trung–Việt) | ✅ chỉ khi build: dịch nghĩa Trung đầu tiên của ECDICT sang Việt để đưa nghĩa OVDP phổ biến lên đầu (`build/xephang.py`) | CC BY-SA 4.0; dùng chung `../tu-dien-offline/_src/CVDICT.u8` |
 | CMUdict | ✅ chỉ khi build: thêm dấu trọng âm còn thiếu; dùng để đối chiếu, tìm phiên âm sai | BSD-2; không đưa vào file HTML (giọng Mỹ) |
+| Britfone 3.0.1 (JoseLlarena/Britfone) | ✅ phiên âm chính (~6.600 từ, giọng Anh RP); dạng đọc mạnh đứng trước dạng yếu (to: /ˈtuː, tə/) | MIT. Ký hiệu đổi sang kiểu từ điển (ɛ→e, ɐ→ʌ, ɹ→r), dấu trọng âm dời về đầu âm tiết; từ không có trong Britfone mới dùng ECDICT |
+| ipa-dict `en_UK` (open-dict-data) | ✅ chỉ để kiểm: `build/kiem_ipa.py` so từng âm và trọng âm, ghi `data/_gen/kiem-ipa.tsv` | GPL; không đưa vào HTML. Danh sách nghi vấn đã xem hết A1–C2 + ngoài CEFR (13/12/2026); phần lớn còn lại là khác biệt hợp lệ hoặc lỗi của en_UK |
+| Wiktionary tiếng Anh, mục từ tiếng Việt (kaikki.org) | ✅ chỉ để kiểm: `build/kiem_nghia.py` đảo "văn phòng = office" thành ý kiến thứ hai về nghĩa phổ biến | CC BY-SA; không đưa vào HTML |
 | Từ điển Anh–Việt OVDP/FVDP (`star_anhviet`) | ✅ nghĩa Việt | GPL. Xếp nghĩa kiểu từ điển cổ (office: "sự giúp đỡ" trước "văn phòng") → `xephang.py` đưa nghĩa phổ biến lên đầu (~1.800 từ, nhật ký ở `data/_gen/nghia-doi-thu-tu.tsv`); một số mục hỏng ký tự/lỗi chính tả (wed, spot, temple) → sửa tay. Với từ CEFR, nghĩa xưởng không đè nghĩa thông thường mà hiện riêng dòng "Trong xưởng" |
 | Tatoeba Anh–Việt | ✅ câu ví dụ (4.137 từ) | CC BY 2.0 FR; bản dịch cộng đồng, có câu chưa sát |
 | Oxford 3000/5000, English Vocabulary Profile, English Grammar Profile (Cambridge) | ⛔ | Có bản quyền, không có giấy phép dùng lại |
