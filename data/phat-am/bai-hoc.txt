@@ -1,0 +1,254 @@
+# Bài học phát âm. Cú pháp:
+#   ## Tiêu đề | Nhóm
+#   dòng thường = đoạn văn (**đậm**)   - … = gạch đầu dòng   > câu tiếng Anh | ghi chú (có nút 🔊)
+# Trọng âm trong ghi chú viết HOA âm tiết được nhấn: pho-TO-gra-phy.
+
+## Đọc phiên âm IPA | Nền tảng
+Chữ viết tiếng Anh không cho biết cách đọc (cùng chữ "ough": though, through, tough, cough đọc khác nhau). Vì vậy từ điển dùng **phiên âm IPA** – mỗi ký hiệu là MỘT âm. Học thuộc 44 âm ở mục "Bảng 44 âm" là chìa khoá để tự đọc đúng mọi từ mới.
+- **ː** (hai chấm) = âm DÀI: /ɪ/ ngắn trong ship, /iː/ dài trong sheep.
+- **ˈ** (phẩy trên) đặt TRƯỚC âm tiết mang trọng âm chính: /ˈteɪbl/ = TA-ble; /həˈtel/ = ho-TEL.
+- **ˌ** (phẩy dưới) = trọng âm phụ, nhẹ hơn: /ˌɪntəˈnæʃnəl/ = in-ter-NA-tion-al.
+- **/ə/** là âm nhẹ nhất, "ơ" lười – gặp nó thì đừng đọc rõ.
+- Từ điển trong file này dùng giọng Anh (Anh–Anh). Giọng Mỹ khác chủ yếu ở /r/ cuối và một vài nguyên âm (xem bài "Anh–Anh và Anh–Mỹ").
+> though – through – tough – cough | /ðəʊ/ – /θruː/ – /tʌf/ – /kɒf/: cùng "ough" mà 4 cách đọc
+> hotel | /həʊˈtel/: ho-TEL (trọng âm âm tiết 2)
+
+## 7 lỗi người Việt hay mắc nhất | Nền tảng
+Tiếng Việt là ngôn ngữ đơn âm tiết, có thanh điệu, ít âm cuối – nên khi nói tiếng Anh ta mang theo các thói quen sau. Sửa được 7 lỗi này, người nghe sẽ hiểu bạn dễ hơn rất nhiều.
+- **1. Bỏ âm cuối**: nice → "nai", five → "phai", like → "lai". Tiếng Anh âm cuối mang NGHĨA (nine – nice – night – knife là 4 từ khác nhau).
+- **2. Không đọc đuôi -s, -ed**: "He work yesterday", "two book". Người nghe mất thông tin số nhiều và thì quá khứ.
+- **3. Thêm "ơ" giữa cụm phụ âm**: street → "xơ-tơ-rít", stop → "xơ-tốp". Phải đọc liền: /striːt/ là MỘT âm tiết.
+- **4. Đọc đều từng âm tiết, không có trọng âm**: com-pu-ter đều nhau. Tiếng Anh phải nhấn một âm tiết và đọc nhẹ các âm còn lại: com-PU-ter.
+- **5. Gắn thanh điệu tiếng Việt**: đọc "OK" thành "ô-kê" dấu sắc, "coffee" thành "cà phê". Tiếng Anh dùng cao độ để nhấn và tạo ngữ điệu câu, không theo từng âm tiết.
+- **6. Thay âm không có trong tiếng Việt**: θ → "th"/"s" (think → sink), ð → "d", r → "z", ʃ → "s" (she → see), æ → "e".
+- **7. Không nối âm**: đọc rời từng từ "pick – it – up" thay vì "pi-ki-tup".
+> I like it. | Đừng đọc "ai lai ít" – phải có /k/: /aɪ ˈlaɪk ɪt/ → "ai-lai-kit"
+> She works in the street. | /ʃ/ chu môi, -s trong works, cụm /str/ liền
+
+## Âm cuối – thứ quan trọng nhất | Nền tảng
+Nghiên cứu về tiếng Anh giao tiếp quốc tế cho thấy người nghe hiểu sai chủ yếu do **mất âm cuối và cụm phụ âm**, chứ không phải do giọng. Vì vậy hãy ưu tiên luyện âm cuối trước khi lo giọng "giống người bản xứ".
+- Phụ âm cuối phải được **bật ra nhẹ** (/t/, /k/, /p/) hoặc **giữ lại** đủ lâu để nghe thấy (/s/, /z/, /f/, /v/, /l/, /n/, /m/).
+- Âm cuối hữu thanh (/b/, /d/, /g/, /v/, /z/) làm nguyên âm đứng trước **dài hơn**: bad dài hơn bat; bag dài hơn back.
+- Âm /s/ /z/ cuối giữ như tiếng rắn "xxx", "zzz" – đừng cắt cụt.
+- Âm /l/ cuối (feel, school, cool): nâng lưỡi lên, nghe gần như "u/ô" nhẹ: feel ≈ "phiu", không phải "phin".
+> nine – nice – night – knife | 4 từ chỉ khác âm cuối: /naɪn/ – /naɪs/ – /naɪt/ – /naɪf/
+> bad – bat · bag – back · rice – rise | Âm cuối hữu thanh làm nguyên âm dài hơn
+> I need five boxes. | five /faɪv/ có /v/, boxes /ˈbɒksɪz/
+
+## Cụm phụ âm | Nền tảng
+Tiếng Anh có thể có 3 phụ âm đứng liền nhau ở đầu (street, splash) và tới 4 ở cuối (texts /teksts/). Không được chèn "ơ" vào giữa.
+- Đầu từ: **st, sp, sk, str, spr, scr, pl, bl, cl, fl, gr, tr, dr…**: đọc phụ âm đầu thật nhẹ và nhanh rồi lướt sang phụ âm sau.
+- Cuối từ: **-st, -nd, -nk, -ks, -kts, -nts, -sts**: luyện chậm từng phần rồi ghép lại (tex → text → texts).
+- Mẹo: nối ngược. Luyện "-eet" → "-reet" → "-treet" → "street".
+> street – strong – screen – spring | Một âm tiết, không có "ơ" chen giữa
+> products – texts – months | /ˈprɒdʌkts/ /teksts/ /mʌnθs/
+> asked | /ɑːskt/ – một âm tiết, cuối là /skt/
+
+## Cách đọc đuôi -s / -es | Đuôi -s, -ed
+Áp dụng cho danh từ số nhiều (boxes), động từ ngôi 3 (works), sở hữu cách (Tom's) và viết tắt (it's). Quy tắc dựa vào **ÂM CUỐI** của từ gốc (âm, không phải chữ):
+- **/ɪz/** (thêm một âm tiết) sau các âm xì: /s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/ – boxes, buses, washes, watches, changes, garages.
+- **/s/** sau âm vô thanh: /p/, /t/, /k/, /f/, /θ/ – stops, cats, works, laughs, months.
+- **/z/** sau âm hữu thanh và mọi nguyên âm: /b/, /d/, /g/, /v/, /l/, /m/, /n/, /ŋ/, /r/ và nguyên âm – jobs, needs, bags, lives, calls, items, machines, things, plays.
+- Mẹo: chạm tay vào cổ họng. Âm cuối làm cổ RUNG (hữu thanh) → /z/; không rung → /s/.
+> boxes – watches – changes | /ɪz/: thêm âm tiết
+> stops – cats – works | /s/
+> jobs – needs – machines – plays | /z/
+
+## Cách đọc đuôi -ed | Đuôi -s, -ed
+Đuôi -ed của động từ có quy tắc có 3 cách đọc, cũng dựa vào **âm cuối** của động từ gốc:
+- **/ɪd/** (thêm một âm tiết) sau /t/ và /d/: wanted, needed, started, decided, waited.
+- **/t/** sau âm vô thanh /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, /θ/: stopped, worked, laughed, passed, washed, watched.
+- **/d/** sau âm hữu thanh và nguyên âm: called, changed, opened, played, cleaned, used.
+- Lỗi rất hay gặp: đọc mọi -ed thành "ét" thêm âm tiết: worked thành "wớc-két". Chỉ thêm âm tiết khi gốc kết thúc bằng /t/ hoặc /d/.
+- Tính từ đặc biệt đọc /ɪd/: naked, wicked, beloved, learned (= uyên bác), aged (= già).
+> wanted – needed – started | /ɪd/: want-id, need-id
+> stopped – worked – washed | /t/: worked = /wɜːkt/ một âm tiết
+> called – played – cleaned | /d/
+> I checked the machine and cleaned the sensor. | checked /tʃekt/, cleaned /kliːnd/
+
+## Trọng âm từ là gì? | Trọng âm từ
+Mỗi từ tiếng Anh có từ hai âm tiết trở lên có **một âm tiết được nhấn**: đọc **to hơn, dài hơn, cao hơn** và nguyên âm rõ hơn. Các âm tiết còn lại đọc nhẹ, ngắn, nguyên âm thường biến thành /ə/.
+- Đặt sai trọng âm, người bản xứ có thể không nhận ra từ, dù từng âm đều đúng: hoTEL đọc thành HOtel, deVElop thành DEvelop.
+- Một số từ đổi trọng âm thì đổi **loại từ**: REcord (danh từ, hồ sơ) – reCORD (động từ, ghi lại).
+- Khi học từ mới, hãy học luôn trọng âm: nhìn dấu ˈ trong phiên âm.
+- Cách luyện: vỗ tay hoặc gõ bàn mạnh ở âm tiết nhấn, nhẹ ở các âm tiết khác: com-PU-ter → cạch-CẠCH-cạch.
+> computer | com-PU-ter /kəmˈpjuːtə/ – âm tiết 1 và 3 đọc nhẹ /ə/
+> photograph – photography – photographic | PHO-to-graph · pho-TO-gra-phy · pho-to-GRA-phic: cùng gốc, trọng âm di chuyển
+> banana | ba-NA-na /bəˈnɑːnə/: hai âm "a" không nhấn đều đọc /ə/
+
+## Quy tắc trọng âm theo loại từ | Trọng âm từ
+Không có quy tắc nào đúng 100%, nhưng các quy tắc sau đúng với phần lớn từ thông dụng:
+- **Danh từ & tính từ 2 âm tiết**: thường nhấn âm tiết **ĐẦU** – TA-ble, PROB-lem, HAP-py, HEAV-y (ngoại lệ hay gặp: ma-CHINE, ho-TEL, de-SIGN, a-LONE).
+- **Động từ 2 âm tiết**: thường nhấn âm tiết **SAU** – deCIDE, reLAX, beGIN, inSTALL, reMOVE.
+- **Cặp danh từ – động từ cùng chữ**: danh từ nhấn đầu, động từ nhấn sau – REcord/reCORD, PREsent/preSENT, OBject/obJECT, PERmit/perMIT, INcrease/inCREASE, CONtract/conTRACT, PROduce/proDUCE, EXport/exPORT.
+- **Từ 3 âm tiết trở lên**: thường nhấn âm tiết thứ 3 tính từ cuối – CA-na-da, e-CO-no-my, PHO-to-graph, de-VE-lop-ment.
+- **Tiền tố** (un-, re-, dis-, in-, pre-) thường KHÔNG nhận trọng âm: unHAPpy, reDO, disCONnect.
+> record (n.) – record (v.) | Danh từ: /ˈrekɔːd/ RE-cord · Động từ: /rɪˈkɔːd/ re-CORD
+> We need to record the data in the record book. | Câu có cả hai
+> increase | Danh từ IN-crease · động từ in-CREASE: "an INcrease in sales" – "sales inCREASE"
+
+## Quy tắc trọng âm theo hậu tố | Trọng âm từ
+Hậu tố là manh mối tốt nhất để đoán trọng âm của từ dài:
+- **Nhấn ngay TRƯỚC hậu tố**: -tion, -sion, -ic, -ical, -ity, -ify, -ial, -ian, -ious, -eous, -ient, -ience, -logy, -graphy: inforMAtion, deCIsion, eLECtric, techNOlogy, possiBIlity, eLECtrical, techNIcian.
+- **Nhấn vào chính hậu tố**: -ee, -eer, -ese, -ique, -ette, -oo: employEE, engiNEER, VietnamESE, techNIQUE, shamPOO.
+- **Không làm đổi trọng âm của gốc**: -ment, -ness, -ful, -less, -ly, -er, -or, -able, -ing, -ed, -ize: deVElop → deVElopment, OPerate → OPerator, CAREful, aDJUSTable.
+- **-ate** (động từ 3+ âm tiết): nhấn âm tiết thứ 3 tính từ cuối – CA-li-brate, O-pe-rate, com-MU-ni-cate.
+> information – decision – technology – technician | in-for-MA-tion · de-CI-sion · tech-NO-lo-gy · tech-NI-cian
+> employee – engineer – technique | em-ploy-EE · en-gi-NEER · tech-NIQUE
+> develop – development – developer | de-VE-lop → de-VE-lop-ment → de-VE-lo-per (không đổi)
+
+## Từ ghép, số đếm và cụm động từ | Trọng âm từ
+- **Danh từ ghép**: nhấn phần ĐẦU – TOOLbox, SCREWdriver, FIRE exit, SAFEty glasses, PARKing lot. So sánh: a BLACKboard (bảng đen – danh từ ghép) ≠ a black BOARD (một tấm ván màu đen).
+- **Số -teen và -ty**: thirTEEN – THIRty, fifTEEN – FIFty. Đây là lỗi gây hiểu lầm nghiêm trọng khi báo số lượng! Khi cần chắc chắn, nói thêm "one-five" hoặc "five-zero".
+- **Cụm động từ**: nhấn vào tiểu từ – set UP, turn OFF, carry OUT. Danh từ tạo từ cụm động từ thì nhấn đầu: a SETup, a BREAKdown, a CHECKout.
+> fifteen – fifty | fif-TEEN /ˌfɪfˈtiːn/ · FIF-ty /ˈfɪfti/
+> We need fifteen, not fifty. | Nhấn rõ -TEEN và FIF-
+> Please set up the machine. The setup takes ten minutes. | set UP (động từ) · SET-up (danh từ)
+
+## Từ nội dung và từ chức năng | Trọng âm câu & nhịp
+Trong câu, không phải từ nào cũng được nhấn như nhau:
+- **Từ nội dung** (mang nghĩa) được NHẤN: danh từ, động từ chính, tính từ, trạng từ, từ để hỏi (what, where…), từ phủ định (not, never, can't), số đếm.
+- **Từ chức năng** (ngữ pháp) đọc NHẸ, NHANH, thường ở dạng yếu: mạo từ (a, the), giới từ (to, for, of, at), đại từ (he, them), trợ động từ (is, are, can, have, was), liên từ (and, but).
+- Nếu chỉ nghe được các từ nhấn, người nghe vẫn đoán được ý: "NEED – CHECK – MOtor – TOmorrow".
+> I need to check the motor tomorrow. | i NEED to CHECK the MO-tor to-MOR-row
+> Can you send me the report by Friday? | can you SEND me the rePORT by FRIday
+> I can't come. vs I can come. | can't được NHẤN /kɑːnt/; can đọc yếu /kən/ – nghe kỹ để phân biệt
+
+## Dạng yếu (weak forms) | Trọng âm câu & nhịp
+Các từ chức năng thường đọc **dạng yếu**, nguyên âm thành /ə/. Người học đọc dạng mạnh mọi lúc sẽ nghe cứng và chậm; quan trọng hơn: không biết dạng yếu thì **không nghe ra** người bản xứ nói gì.
+- a /ə/, an /ən/, the /ðə/ (trước nguyên âm /ði/)
+- to /tə/, for /fə/, of /əv/, at /ət/, from /frəm/
+- and /ən/ (bread and butter = "bre-dən-butter"), but /bət/, or /ə/
+- can /kən/, was /wəz/, were /wə/, have /əv/, has /əz/, do /də/, does /dəz/
+- you /jə/, them /ðəm/, him /ɪm/, her /ə/, us /əs/
+- Dùng dạng MẠNH khi từ đứng cuối câu hoặc được nhấn: "What are you looking AT?" /æt/; "Yes, I CAN." /kæn/.
+> a cup of tea | /ə ˈkʌp əv ˈtiː/ → "ơ-CẮ-pơ-TI"
+> I was going to call you. | /aɪ wəz ˈɡəʊɪŋ tə ˈkɔːl jə/
+> fish and chips | /ˈfɪʃ ən ˈtʃɪps/
+
+## Nhịp tiếng Anh | Trọng âm câu & nhịp
+Tiếng Việt đọc mỗi âm tiết dài gần bằng nhau. Tiếng Anh thì khác: **khoảng cách giữa các trọng âm gần đều nhau**, các âm tiết không nhấn ở giữa bị "nén" lại cho vừa nhịp. Vì vậy câu dài hơn chưa chắc đọc lâu hơn.
+- Luyện bằng cách gõ nhịp đều: mỗi tiếng gõ rơi vào một từ nhấn, các từ nhẹ chen vào giữa.
+- Ba câu dưới đây có cùng 3 trọng âm nên đọc mất thời gian gần bằng nhau.
+> CATS CHASE MICE. | 3 trọng âm, 3 âm tiết
+> The CATS will CHASE the MICE. | 3 trọng âm, 6 âm tiết – nén các từ nhẹ
+> The CATS have been CHASing the MICE. | 3 trọng âm, 8 âm tiết – vẫn cùng nhịp
+
+## Nhấn để đổi nghĩa | Trọng âm câu & nhịp
+Người nói có thể nhấn MẠNH một từ bất kỳ để làm nổi bật thông tin mới hoặc sự đối lập. Cùng một câu, nhấn khác chỗ thì nghĩa khác:
+> I didn't say he took the tool. | Nhấn I ("I didn't say"): người khác nói, không phải tôi
+> I didn't SAY he took the tool. | Nhấn SAY: tôi không NÓI (có thể tôi ám chỉ)
+> I didn't say HE took the tool. | Nhấn HE: tôi nói người khác lấy
+> I didn't say he took the TOOL. | Nhấn TOOL: anh ta lấy thứ khác
+- Khi sửa lỗi trong giao ca: "Not Line TWO – Line THREE." Nhấn đúng từ khác biệt giúp người nghe bắt ngay.
+
+## Nối phụ âm với nguyên âm | Nối âm
+Khi một từ kết thúc bằng **phụ âm** và từ sau bắt đầu bằng **nguyên âm**, người bản xứ đọc liền, phụ âm "nhảy" sang từ sau. Đây là lý do nhiều câu dễ đọc nhưng khó nghe.
+> turn off | "tơ-nóp" /tɜː ˈnɒf/
+> pick it up | "pi-ki-tắp"
+> check it out | "che-ki-tao"
+> an hour and a half | "ơ-nao-ơ-nơ-háp"
+> Put it on. | "pu-ti-ton"
+- Luyện: đọc chậm từng từ, rồi bỏ khoảng nghỉ, rồi nhanh dần.
+
+## Chèn âm /j/, /w/, /r/ | Nối âm
+Khi hai nguyên âm gặp nhau giữa hai từ, người bản xứ chèn một âm lướt nhỏ để nối:
+- Sau /iː/, /ɪ/, /eɪ/, /aɪ/, /ɔɪ/ → chèn **/j/**: I am → "ai-yam", the end → "đi-yend", say it → "sei-yit".
+- Sau /uː/, /ʊ/, /əʊ/, /aʊ/ → chèn **/w/**: go out → "gâu-wao", do it → "đu-wit", how are you → "hao-wa-yu".
+- Anh–Anh: chữ "r" cuối từ chỉ được đọc khi từ sau bắt đầu bằng nguyên âm: car /kɑː/ nhưng car engine → "ka-ren-jin"; far away → "fa-rơ-wei".
+> I am ready. | "ai-yam-re-đi"
+> Go out and do it. | "gâu-wao-tơn-đu-wit"
+> There is a problem. | Anh–Anh: "đe-rí-zơ-PRO-blờm"
+
+## Nuốt âm | Nối âm
+Khi nói nhanh, một số âm bị **bỏ hẳn** cho dễ đọc – nhất là /t/ và /d/ kẹp giữa hai phụ âm, và /ə/ không nhấn:
+- /t/, /d/ giữa hai phụ âm: next day → "nex day", last week → "las week", sandwich → "san-wich", handbag → "han-bag".
+- Âm /ə/ bị nuốt: interesting /ˈɪntrəstɪŋ/ (3 âm tiết, không phải 4), comfortable /ˈkʌmftəbl/ ("CUMF-tơ-bồ"), vegetable /ˈvedʒtəbl/, chocolate /ˈtʃɒklət/, different /ˈdɪfrənt/, every /ˈevri/, family /ˈfæmli/.
+- Wednesday đọc /ˈwenzdeɪ/ – chữ d đầu câm.
+> next week – last night – first time | nex-week · las-night · firs-time
+> It's an interesting and comfortable chair. | IN-tres-ting · CUMF-tơ-bồ
+> I'll see you on Wednesday. | /ˈwenzdeɪ/ "WENZ-đây"
+
+## Biến âm khi nói nhanh | Nối âm
+Khi /t/, /d/, /s/, /z/ đứng trước /j/ (you, your, yet), hai âm hoà thành âm mới:
+- /t/ + /j/ → /tʃ/: don't you → "đôn-chu", got you → "gotcha", what you → "wa-chu", last year → "las-chia".
+- /d/ + /j/ → /dʒ/: did you → "đi-ju", would you → "wu-ju", could you → "cu-ju".
+- /s/ + /j/ → /ʃ/: miss you → "mi-shu", this year → "đi-shia".
+- /z/ + /j/ → /ʒ/: as you know → "ơ-giu-nâu".
+- Dạng rút gọn trong văn nói: going to → gonna, want to → wanna, have got to → gotta, let me → lemme, give me → gimme, don't know → dunno. Nghe hiểu được là đủ; KHÔNG viết dạng này trong email công việc.
+> Did you finish it? | "đi-ju-FI-ni-shit"
+> Would you like some coffee? | "wu-ju-LAI-kơm-CO-phi"
+> I'm going to check it. | Văn nói nhanh: "aim-gơ-nơ-CHE-kit"
+
+## Ngữ điệu xuống giọng ↘ | Ngữ điệu
+Ngữ điệu là sự lên xuống cao độ của **cả câu** (khác thanh điệu tiếng Việt gắn với từng âm tiết). Giọng **xuống ↘** ở từ nhấn cuối câu dùng cho:
+- Câu khẳng định, câu mệnh lệnh: "The machine has stopped ↘."
+- Câu hỏi có từ để hỏi (Wh-): "Where is the toolbox ↘?" "What time does the shift start ↘?"
+- Câu cảm thán: "What a great idea ↘!"
+- Người Việt hay lên giọng cuối câu hỏi Wh- vì quen câu hỏi tiếng Việt – nghe như đang ngạc nhiên hoặc hỏi lại.
+> The machine has stopped. | xuống giọng ở STOPPED ↘
+> Where is the toolbox? | xuống ở TOOLbox ↘ (không lên giọng)
+> Please wear your gloves. | mệnh lệnh: xuống ↘
+
+## Ngữ điệu lên giọng ↗ | Ngữ điệu
+Giọng **lên ↗** cuối câu dùng cho:
+- Câu hỏi Có/Không: "Is the line running ↗?" "Can you help me ↗?"
+- Câu hỏi lại vì nghe không rõ hoặc ngạc nhiên: "Sorry ↗?" (= Anh nói lại được không?) "Tomorrow ↗?"
+- Câu chưa nói xong, đang liệt kê: "First ↗, turn off the power ↗; then ↗, open the door ↘."
+- Lời chào thân thiện, lịch sự: "Good morning ↗!"
+> Is the line running? | lên ở RUNning ↗
+> Sorry? | lên giọng = xin nhắc lại; xuống giọng "Sorry ↘." = xin lỗi
+> Tomorrow? | lên = ngạc nhiên, hỏi lại
+
+## Câu hỏi đuôi và câu lựa chọn | Ngữ điệu
+- **Câu hỏi đuôi**: xuống ↘ khi bạn gần chắc và chỉ muốn xác nhận; lên ↗ khi bạn thật sự không chắc.
+- **Câu hỏi lựa chọn (or)**: lên ở phương án đầu, XUỐNG ở phương án cuối: "Tea ↗ or coffee ↘?" Nếu lên ở cả hai ("Tea or coffee ↗?") nghĩa là "Anh có muốn uống gì không?" (Có/Không).
+- **Liệt kê**: lên – lên – xuống ở mục cuối: "We need screws ↗, nuts ↗ and washers ↘."
+> The meeting is at ten, isn't it? | ↘ ở ISN'T it: xác nhận · ↗: hỏi thật
+> Do you want tea or coffee? | TEA ↗ or COF-fee ↘ (chọn một)
+> We need screws, nuts and washers. | ↗ ↗ ↘
+
+## Ngữ điệu và thái độ | Ngữ điệu
+Ngữ điệu cho biết **thái độ** nhiều hơn từ ngữ. Cùng một câu "Thank you", giọng phẳng nghe lạnh nhạt; có lên xuống nghe thân thiện.
+- Giọng quá phẳng (đều đều một cao độ) khiến người bản xứ nghĩ bạn chán, giận hoặc thô lỗ – dù bạn không có ý đó.
+- Khi nhờ vả, mở rộng biên độ cao độ một chút: "Could you HELP me with this ↗?" nghe lịch sự hơn.
+- Lời từ chối, xin lỗi nên đọc chậm và mềm hơn: "I'm SOrry ↘, I can't make it."
+- "Really ↗?" (thật á – quan tâm) khác "Really ↘." (thế à – hờ hững hoặc không tin).
+> Thank you. | Nhấn THANK, giọng đi từ cao xuống: thân thiện
+> Could you help me with this? | lịch sự: lên nhẹ cuối câu
+> Really? | ↗ thích thú · ↘ hờ hững
+
+## Ngắt nghỉ theo cụm ý | Ngữ điệu
+Người bản xứ chia câu dài thành các **cụm ý** (thought groups), mỗi cụm có một từ nhấn chính, giữa các cụm có nghỉ ngắn. Ngắt sai chỗ làm câu khó hiểu, thậm chí đổi nghĩa.
+- Ngắt sau cụm chủ ngữ dài, trước mệnh đề phụ, ở dấu phẩy, giữa các mục liệt kê.
+- Không ngắt giữa mạo từ và danh từ, giữa động từ và tân ngữ ngắn.
+- Ví dụ đổi nghĩa: "The manager said / the engineer is late." (kỹ sư muộn) ≠ "The manager / said the engineer / is late." (quản lý muộn).
+> When the light turns red, / stop the machine / and call the leader. | 3 cụm ý, mỗi cụm một từ nhấn
+> If you have any questions, / please let me know. | Nghỉ ở dấu phẩy, xuống giọng cuối
+
+## Anh–Anh và Anh–Mỹ | Giọng & mẹo
+TOEIC dùng nhiều giọng (Mỹ, Anh, Canada, Úc). Cần nhận ra các khác biệt chính để nghe hiểu, còn khi nói thì chọn MỘT giọng và giữ nhất quán.
+- **/r/ cuối và trước phụ âm**: Mỹ đọc rõ (car /kɑːr/, work /wɜːrk/), Anh không đọc (car /kɑː/, work /wɜːk/).
+- **/t/ giữa hai nguyên âm**: Mỹ đọc thành âm "đ" nhẹ – water ≈ "wa-đờ", better ≈ "be-đờ", city ≈ "si-đi"; Anh đọc /t/ rõ.
+- **Nguyên âm /ɒ/**: Anh tròn môi (hot /hɒt/ ≈ "hót"), Mỹ mở miệng (hot /hɑːt/ ≈ "hát").
+- **Một số từ có /ɑː/ ở Anh nhưng /æ/ ở Mỹ**: can't, bath, ask, after, class.
+- **Từ đọc khác hẳn**: schedule (Anh /ˈʃedjuːl/, Mỹ /ˈskedʒuːl/), tomato, either, route, garage, advertisement.
+- **/əʊ/**: Anh "âu" (go), Mỹ "ô-u".
+> water – better – city | Mỹ: "wa-đờ", "be-đờ", "si-đi"
+> I can't start the car. | Anh: /kɑːnt … stɑːt … kɑː/ · Mỹ: /kænt … stɑːrt … kɑːr/
+> What's the schedule? | Anh "SHED-yul" · Mỹ "SKED-jul"
+
+## Cách luyện để nói chuẩn hơn | Giọng & mẹo
+Mục tiêu thực tế là **dễ hiểu**, không phải "giống hệt người bản xứ". Thứ tự ưu tiên: âm cuối & cụm phụ âm → trọng âm từ → các âm hay nhầm (θ, ʃ, æ, iː/ɪ) → nối âm → ngữ điệu.
+- **Nghe – nhại (shadowing)**: nghe một câu ngắn rồi nhại ngay, bắt chước cả nhịp và lên xuống, không chỉ từng âm. Lặp 5–10 lần.
+- **Tự ghi âm**: ghi giọng mình (điện thoại) rồi so với mẫu. Ta thường không nghe ra lỗi của mình khi đang nói.
+- **Chậm rồi mới nhanh**: đọc chậm, rõ từng âm cuối; khi đúng rồi mới tăng tốc và nối âm.
+- **Nhìn khẩu hình**: dùng gương để kiểm tra lưỡi ở /θ/ (thò ra), môi ở /ʃ/ (chu), /w/ (tròn), /v/ (răng chạm môi).
+- **Học từ kèm trọng âm**: mỗi từ mới, đọc to 3 lần, vỗ tay ở âm tiết nhấn.
+- **Luyện cặp âm** (mục "Cặp âm dễ nhầm"): đọc thật rõ sự khác nhau ship – sheep, walk – work.
+- **Đọc to bài đọc** trong tab Bài đọc, mỗi ngày 5 phút, đánh dấu từ nhấn và chỗ ngắt nghỉ trước khi đọc.
+- **Nút 🔊 trong file này** dùng giọng máy của Windows: trọng âm TỪ khá đúng, nhưng ngữ điệu CÂU kém tự nhiên – chỉ nên dùng để kiểm tra cách đọc từ.
+- Máy không có loa: dựa vào phiên âm IPA và các mô tả khẩu hình trong "Bảng 44 âm"; luyện bằng tai nghe khi có điều kiện.
+> Think about three things. | Luyện /θ/: lưỡi giữa hai răng, thổi hơi
+> She sells sea shells on the sea shore. | Luyện /s/ – /ʃ/: chậm trước, nhanh dần
+> Red lorry, yellow lorry. | Luyện /r/ – /l/

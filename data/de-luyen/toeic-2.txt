@@ -1,0 +1,65 @@
+### TOEIC Reading – Đề 3 (B1)
+S: Part 5 – Incomplete Sentences
+Q: The quality team ------- the samples when the customer called. | was checking | checks | has checked | will check => A // Đang làm thì việc khác xen vào (when + quá khứ) → quá khứ tiếp diễn.
+Q: If the parts arrive on time, we ------- production on Monday. | will start | started | would start | had started => A // Điều kiện loại 1: If + hiện tại, will + V.
+Q: ------- the heavy rain, all trucks arrived on schedule. | Despite | Although | Because | Even though => A // Sau chỗ trống là danh từ (the heavy rain) → Despite; although/even though cần mệnh đề.
+Q: The engineer ------- designed this tool has moved to our new plant. | who | which | whose | where => A // Người làm chủ ngữ trong mệnh đề quan hệ → who.
+Q: Ms. Dao suggested ------- the meeting to Thursday. | moving | to move | move | moved => A // suggest + V-ing.
+Q: The production target was not reached ------- several machine breakdowns. | due to | because | since | as though => A // due to + danh từ (cụm danh từ).
+Q: Customers can return defective products ------- 30 days of purchase. | within | among | above | along => A // within 30 days = trong vòng 30 ngày.
+Q: The director asked us ------- the cost of the project. | to reduce | reducing | reduce | reduced => A // ask + O + to V.
+Q: The new storage system has made it ------- for workers to find materials. | easier | easiest | easily | ease => A // make it + tính từ (so sánh) + for … to V.
+Q: Our office will be closed on Friday, ------- is a national holiday. | which | who | what | where => A // Bổ nghĩa cho "Friday" (vật/ngày, mệnh đề có dấu phẩy) → which (không dùng that sau dấu phẩy).
+Q: The contract must be signed by ------- parties before work begins. | both | either | each | every => A // both + danh từ số nhiều (parties); either/each/every đi với số ít.
+Q: Employees are encouraged to submit ------- for improving efficiency. | suggestions | suggest | suggestive | suggested => A // submit + danh từ (số nhiều, không có mạo từ).
+Q: Mr. Ho has ------- finished the inventory count. | just | yet | still | ever => A // have just + V3 = vừa mới; "yet" dùng ở cuối câu phủ định/hỏi.
+Q: The results of the test ------- better than we expected. | were | was | is being | has been => A // Chủ ngữ chính "The results" (số nhiều) → were.
+Q: Please contact the IT department ------- you have problems logging in. | should | had | would | were => A // Đảo ngữ điều kiện trang trọng: "should you have problems" = "if you have problems". had/would/were không tạo được câu đúng.
+S: Part 6 – Text Completion
+P: To: All Line Leaders. Subject: New defect-tracking tablets. Starting next Monday, each line will (1) ------- a tablet for recording defects. Until now, defects have been written on paper forms, which often (2) ------- errors and delays. With the new system, the data will be sent directly to the quality office. (3) -------. Training sessions of 30 minutes will be held on Thursday and Friday. Please make sure that at least two people from your line (4) ------- one of these sessions.
+Q: (1) | receive | receiving | received | receipt => A // will + động từ nguyên mẫu.
+Q: (2) | led to | resulted | consisted | depended => A // lead to + danh từ = dẫn đến. resulted cần "in", consisted cần "of", depended cần "on".
+Q: (3) | This will allow problems to be identified much faster. | Paper forms are cheaper than tablets. | The quality office will move to Building C. | Tablets are not allowed on the production floor. => A // Câu nối ý: dữ liệu gửi thẳng → phát hiện vấn đề nhanh hơn.
+Q: (4) | attend | attends | attended | attending => A // make sure that + S + V (chủ ngữ số nhiều "two people") → attend.
+S: Part 7 – Reading Comprehension
+P: Riverside Industrial Park – Shuttle Bus Service. Starting 1 May, a free shuttle bus will connect Riverside Industrial Park with Central Station. Buses will run every 20 minutes from 5:30 a.m. to 9:00 a.m. and from 4:30 p.m. to 8:00 p.m., Monday to Saturday. There is no service on Sundays or public holidays. Passengers must show a valid employee badge from any company in the park. The service is paid for by the park management and the companies located in the park.
+Q: Who can use the shuttle bus? | Employees of companies in the park | Anyone with a train ticket | Only workers of one company | Tourists visiting the station => A // "valid employee badge from any company in the park".
+Q: When does the bus NOT run? | On Sundays | On Saturday mornings | At 6 a.m. on weekdays | At 5 p.m. on weekdays => A // "no service on Sundays or public holidays".
+Q: How often do the buses run? | Every 20 minutes | Every hour | Twice a day | Every 5 minutes => A // "every 20 minutes".
+P: Dear Customer Service, I ordered 50 safety helmets (order no. 7781) on 2 June, and they arrived yesterday. Unfortunately, 12 of them have cracks on the side, so we cannot use them. I have attached photos. Could you please send 12 replacement helmets as soon as possible? We have new employees starting next Monday, and they will need the helmets. Also, please let me know whether we should return the damaged ones. Regards, Tran Quoc Bao, Safety Officer
+Q: What is the purpose of the email? | To request replacements for damaged items | To place a new order | To cancel an order | To complain about a late delivery => A // Xin gửi 12 mũ thay thế cho mũ bị nứt.
+Q: Why does Mr. Tran need the helmets quickly? | New employees will start soon. | A safety audit is planned. | The old helmets are too small. | The factory is opening a new line. => A // "We have new employees starting next Monday".
+Q: What does Mr. Tran ask about? | Whether to send back the damaged helmets | The price of the helmets | The delivery date of order 7781 | A discount on the next order => A // "let me know whether we should return the damaged ones".
+
+### TOEIC Reading – Đề 4 (B1–B2)
+S: Part 5 – Incomplete Sentences
+Q: The new assembly line is expected to increase output ------- 15 percent. | by | of | with | at => A // increase by + số % = tăng thêm.
+Q: Applicants should have experience ------- with industrial robots. | working | work | worked | to working => A // experience (in) + V-ing.
+Q: The manual explains ------- to replace the filter. | how | what | which | who => A // how to + V = cách làm gì.
+Q: Our sales have been ------- higher this quarter than last quarter. | significantly | significant | significance | signify => A // Bổ nghĩa cho tính từ so sánh "higher" → trạng từ.
+Q: By the time the inspector arrived, the workers ------- the area. | had cleaned | cleaned | have cleaned | will clean => A // Việc xong trước một mốc quá khứ → quá khứ hoàn thành.
+Q: The board approved the plan ------- some members had concerns. | although | despite | in spite of | however => A // Sau chỗ trống là mệnh đề → although.
+Q: The company will provide free training to ------- employee who joins the program. | every | all | many | several => A // every + danh từ số ít (employee).
+Q: The supplier offered us a discount ------- we placed a larger order. | provided that | in order to | so as | as well as => A // provided that = miễn là (+ mệnh đề).
+Q: The warehouse manager is ------- busy to attend today's meeting. | too | so | very | enough => A // too + adj + to V = quá … để có thể.
+Q: The CEO's speech was very -------, and many employees felt motivated. | inspiring | inspired | inspire | inspiration => A // Bài phát biểu GÂY cảm hứng → -ing.
+Q: We had the old machines ------- by a recycling company. | removed | remove | removing | to remove => A // have + O + V3 = nhờ/thuê ai làm.
+Q: ------- the new procedure, all orders must be approved by two managers. | Under | Above | Over | Along => A // under the new procedure = theo quy trình mới.
+Q: The number of defects ------- since we changed the supplier. | has decreased | have decreased | decreasing | decrease => A // "The number of" + động từ số ít; "since" → hiện tại hoàn thành.
+Q: It is important that every visitor ------- a safety helmet. | wear | wears | wore | wearing => A // It is important that + S + V nguyên mẫu (giả định).
+Q: The training course was so popular ------- a second session was added. | that | which | as | then => A // so + adj + that = quá … đến nỗi.
+S: Part 6 – Text Completion
+P: Thank you for choosing Bright Tools. Your new cordless drill comes with a two-year (1) -------. To register your product, please visit our website and enter the serial number, (2) ------- can be found on the bottom of the battery. (3) -------, the warranty does not cover damage caused by incorrect use. Before using the drill for the first time, charge the battery (4) ------- for at least three hours.
+Q: (1) | warranty | warrant | warranted | warranting => A // Sau tính từ "two-year" cần danh từ: warranty = bảo hành.
+Q: (2) | which | who | where | what => A // Bổ nghĩa cho "the serial number" (vật, có dấu phẩy) → which.
+Q: (3) | Please note | As a result | For example | In the meantime => A // Lưu ý điều kiện bảo hành → Please note.
+Q: (4) | fully | full | fuller | fullness => A // Bổ nghĩa cho động từ "charge" → trạng từ.
+S: Part 7 – Reading Comprehension
+P: MEMO – To: All production staff. From: Plant Manager. In order to reduce energy costs, the following changes will take effect on 1 October. (1) Air conditioners in the offices must be set no lower than 26°C. (2) Machines that will be idle for more than 30 minutes must be switched off. Line leaders are responsible for this. (3) Lights in the warehouse will be controlled by motion sensors. These changes are expected to save about 8% of our monthly electricity bill. Suggestions for further savings are welcome and can be sent to the facilities team.
+Q: What is the main purpose of the memo? | To announce energy-saving measures | To introduce a new plant manager | To report on monthly production | To announce new working hours => A // Giảm chi phí năng lượng.
+Q: Who must make sure idle machines are turned off? | Line leaders | The facilities team | Office staff | Security staff => A // "Line leaders are responsible for this."
+Q: What is suggested about the warehouse lights? | They will turn on automatically when people move. | They will be replaced next year. | They will stay on all night. | They will be switched off by the manager. => A // "controlled by motion sensors".
+P: Customer review of "QuickPack 300" packing machine. We bought two of these machines six months ago. Overall, we are satisfied: setup was fast, and the machines run quietly. The packing speed is exactly as advertised. However, changing the box size takes about 25 minutes, which is longer than we expected. The supplier's technical support has been excellent – they usually answer within an hour. I would recommend this machine to companies that do not change products often. – Purchasing Manager, Mekong Foods
+Q: What does the reviewer like about the machine? | It is quiet. | Changing the box size is quick. | It is cheaper than other machines. | It needs no maintenance. => A // "the machines run quietly".
+Q: What problem does the reviewer mention? | Changing the box size takes a long time. | The machine is slower than advertised. | Technical support is slow. | Setup was difficult. => A // "changing the box size takes about 25 minutes, which is longer than we expected".
+Q: For which company would the reviewer recommend the machine? | One that rarely changes products | One that needs very fast model changes | One with no technical staff | One that packs only very small boxes => A // "companies that do not change products often".

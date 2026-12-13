@@ -1,0 +1,59 @@
+### TOEIC Reading – Đề 5 (B2)
+S: Part 5 – Incomplete Sentences
+Q: ------- you require further assistance, please do not hesitate to contact our support team. | Should | If only | Unless | Had => A // Đảo ngữ điều kiện loại 1: Should you require = If you require.
+Q: The proposal was rejected because it did not meet the ------- requirements. | minimum | minimize | minimally | minimizes => A // "minimum requirements" (yêu cầu tối thiểu) là cụm cố định; danh từ "minimum" dùng như tính từ.
+Q: Not only ------- the deadline, but the team also stayed within budget. | did the team meet | the team met | the team did meet | met the team => A // Đảo ngữ sau "Not only": trợ động từ + S + V.
+Q: Ms. Vo was promoted to plant manager, ------- surprised none of her colleagues. | which | that | what | who => A // "which" thay cho cả mệnh đề phía trước (việc cô ấy được thăng chức).
+Q: The products ------- to the customer last week contained a labeling error. | shipped | shipping | to ship | ship => A // Rút gọn bị động: products (that were) shipped.
+Q: The maintenance schedule has been revised to ------- unexpected breakdowns. | minimize | minimum | minimal | minimally => A // to + động từ nguyên mẫu.
+Q: Had we known about the delay, we ------- the customer earlier. | would have informed | will inform | would inform | had informed => A // Đảo ngữ điều kiện loại 3: Had we known = If we had known → would have V3.
+Q: The auditor insisted that the records ------- kept for at least five years. | be | are | were | being => A // insist that + S + be (giả định, động từ nguyên mẫu).
+Q: The two companies have agreed to share the cost of the research -------. | equally | equal | equality | equalize => A // Bổ nghĩa cho động từ "share" → trạng từ.
+Q: Hardly ------- the new system been installed when users began reporting problems. | had | has | did | was => A // Hardly had + S + V3 … when … = vừa mới … thì.
+Q: The new regulations apply to all factories, ------- of their size. | regardless | regarding | regard | regarded => A // regardless of = bất kể.
+Q: Mr. Chen is the person ------- approval is needed for all purchases over $5,000. | whose | who | whom | which => A // whose + danh từ (approval của ông ấy).
+Q: The more efficiently we use our resources, ------- our costs will be. | the lower | lower | the lowest | lowest => A // Càng … càng: the + so sánh hơn …, the + so sánh hơn …
+Q: All suppliers are required to comply ------- our environmental standards. | with | to | for | by => A // comply with = tuân thủ.
+Q: The marketing budget was cut, ------- the campaign was still a success. | yet | so | for | because => A // yet = nhưng (đối lập).
+S: Part 6 – Text Completion
+P: Hanoi, 12 May – Delta Components announced today that it will open a second factory in Bac Giang province. The new facility, which will cost an estimated $40 million, is (1) ------- to begin operation next year. It will produce cable assemblies for the automotive industry and is expected to create 800 jobs. (2) -------. "Demand for our products has grown rapidly," said CEO Linh Do. "This investment will allow us to respond more (3) ------- to our customers' needs." The company plans to recruit most of the workers locally and will provide (4) ------- training for new employees.
+Q: (1) | scheduled | schedule | scheduling | schedules => A // be scheduled to V = được lên lịch để.
+Q: (2) | Most of these positions will be in production and quality control. | The company was founded by Ms. Do's grandfather. | Car sales fell sharply last year. | The first factory will close next month. => A // Câu bổ sung cho ý "create 800 jobs".
+Q: (3) | quickly | quick | quickness | quicker => A // respond more quickly (trạng từ, so sánh hơn với "more").
+Q: (4) | comprehensive | comprehension | comprehend | comprehensively => A // Trước danh từ "training" cần tính từ.
+S: Part 7 – Reading Comprehension
+P: [E-mail 1] To: Purchasing Team · From: Kevin Tran, Production Manager · Subject: Gloves. Dear team, operators on Lines 3 and 4 have complained that the new cut-resistant gloves are too thick, which makes it difficult to handle small screws. Several operators have stopped wearing them, which is a safety risk. Could you look for a thinner model that still meets the cut-protection level we require (Level C)? I'd like to have samples by the end of the month. — [E-mail 2] To: Kevin Tran · From: Mai Le, Purchasing · Subject: RE: Gloves. Hi Kevin, I contacted three suppliers. Only SafeHand offers a Level C glove that is thinner than our current one. Its price is 15% higher, but they will send 20 free sample pairs next week. If the operators like them, we could switch from the next order in June. Best, Mai
+Q: Why did Mr. Tran write the first e-mail? | Operators find the current gloves hard to work with. | The gloves are too expensive. | A supplier stopped delivering gloves. | Operators lost their gloves. => A // Găng quá dày, khó cầm vít nhỏ.
+Q: What is suggested about the SafeHand gloves? | They provide the required protection level. | They are cheaper than the current gloves. | They are thicker than the current gloves. | They will be used from next week. => A // "a Level C glove" – đúng mức bảo vệ yêu cầu; giá cao hơn 15%, mỏng hơn, chỉ gửi mẫu tuần sau.
+Q: What will happen next week? | Free samples will be sent. | The June order will be delivered. | Operators will receive training. | Mr. Tran will visit SafeHand. => A // "they will send 20 free sample pairs next week".
+Q: When could the company start using the new gloves regularly? | From the June order | From the end of this month | Immediately | Next year => A // "we could switch from the next order in June".
+
+### TOEIC Reading – Đề 6 (B2)
+S: Part 5 – Incomplete Sentences
+Q: The software update is ------- to improve the speed of the inspection system. | intended | intending | intention | intent => A // be intended to V = nhằm để.
+Q: ------- the shortage of raw materials, production will continue as planned. | Notwithstanding | Although | Nevertheless | Even if => A // Notwithstanding + danh từ = bất chấp; although/even if cần mệnh đề; nevertheless là trạng từ.
+Q: The committee will consider all applications ------- by the end of the month. | received | receiving | receive | to receiving => A // applications (that are) received → V3 bị động.
+Q: The safety inspection revealed that several emergency exits ------- by boxes. | had been blocked | had blocked | have blocking | blocked by => A // Bị động quá khứ hoàn thành: lối thoát bị chặn trước thời điểm kiểm tra.
+Q: Ms. Bui is ------- qualified for the position of quality manager. | highly | high | height | higher => A // highly qualified = có trình độ cao (trạng từ bổ nghĩa tính từ).
+Q: Customers who purchase the extended warranty are entitled ------- free repairs. | to | for | with | of => A // be entitled to + N = được hưởng.
+Q: The board will announce its decision once all the data ------- analyzed. | has been | will be | had been | is being => A // Mệnh đề thời gian (once) dùng hiện tại/hiện tại hoàn thành thay cho tương lai.
+Q: The company's profits rose sharply, ------- to strong demand in Asia. | owing | owe | owed | owes => A // owing to = nhờ/do.
+Q: Our new line can produce twice as many units ------- the old one. | as | than | so | like => A // twice as many … as.
+Q: The training manual should be written in ------- language so that new staff can understand it easily. | plain | plainly | plainness | plains => A // Trước danh từ "language" cần tính từ.
+Q: Only after the investigation was completed ------- the cause of the fire. | did the company announce | the company announced | announced the company | the company did announce => A // Đảo ngữ sau "Only after …": trợ động từ + S + V.
+Q: The contract will be renewed automatically ------- either party gives notice of termination. | unless | whereas | so that | in case of => A // unless = trừ khi.
+Q: Mr. Huynh has been with the company longer than ------- else on the team. | anyone | other | someone | no one => A // So sánh với tất cả người khác: longer than anyone else.
+Q: The machine's output is ------- consistent, with less than 0.1% variation. | remarkably | remarkable | remark | remarked => A // Bổ nghĩa tính từ "consistent" → trạng từ.
+Q: The engineers recommended ------- the cooling system before summer. | upgrading | to upgrade | upgrade | upgraded => A // recommend + V-ing.
+S: Part 6 – Text Completion
+P: Dear valued customer, we are writing to let you know about a change to our delivery service. Due to the (1) ------- cost of fuel, a delivery charge of $15 will be added to orders under $500, starting 1 August. Orders of $500 or more will (2) ------- to be delivered free of charge. (3) -------. Customers who place regular orders may wish to combine them into larger orders to (4) ------- this charge. Thank you for your continued business.
+Q: (1) | rising | risen | rose | rises => A // Phân từ hiện tại làm tính từ trước danh từ: the rising cost (chi phí đang tăng).
+Q: (2) | continue | continuing | continued | continuation => A // will + động từ nguyên mẫu.
+Q: (3) | We regret having to make this change. | Our new office opened last month. | Fuel prices have fallen recently. | All orders are now delivered by bicycle. => A // Câu xin lỗi phù hợp ngữ cảnh thông báo tăng phí. "Fuel prices have fallen" mâu thuẫn với "rising cost".
+Q: (4) | avoid | avoidance | avoiding | avoidable => A // to + động từ nguyên mẫu.
+S: Part 7 – Reading Comprehension
+P: [Article] Local manufacturer wins export award. Sao Viet Precision, a maker of machined metal parts based in Dong Nai, has received this year's Provincial Export Award. The company's exports rose by 35% last year, mainly to customers in Germany and South Korea. According to director Pham Thi Hoa, the key to this growth was investment in quality. "Three years ago, our defect rate was above 2%. We trained every operator in basic statistics and installed measuring equipment on every machine. Today, the rate is below 0.3%," she explained. The company, which employs 420 people, now plans to build a training center that will also be open to students from local technical schools.
+Q: What is the article mainly about? | A company's success and its causes | A new law about exports | The opening of a technical school | Problems in the metal industry => A // Bài nói về giải thưởng xuất khẩu và lý do tăng trưởng.
+Q: According to Ms. Pham, what helped the company grow? | Improving quality | Lowering prices | Hiring more managers | Moving to a new location => A // "the key to this growth was investment in quality".
+Q: What is indicated about the planned training center? | Students from outside the company can use it. | It will be built in Germany. | It has already been completed. | It is only for managers. => A // "also be open to students from local technical schools".
+Q: The word "rate" in the article is closest in meaning to | percentage | speed | price | grade => A // defect rate = tỷ lệ lỗi (percentage).

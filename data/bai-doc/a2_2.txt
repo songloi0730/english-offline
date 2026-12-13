@@ -1,0 +1,41 @@
+@@ At the Doctor's | Đi khám bác sĩ
+Last Tuesday I woke up with a headache and a sore throat. I also felt very hot, so I called my supervisor and told him I couldn't come to work.
+In the afternoon, I went to a clinic near my house. I waited for about forty minutes because there were many patients. The doctor asked me some questions and checked my temperature. It was thirty-eight and a half degrees.
+She said I had the flu and gave me some medicine. She told me to drink a lot of water, eat soft food and rest for two days. I also had to bring a medical certificate to the HR office when I went back to work. After three days, I felt much better.
+==
+Thứ Ba tuần trước tôi thức dậy với cơn đau đầu và đau họng. Tôi cũng thấy người rất nóng nên đã gọi tổ trưởng và báo là không đi làm được.
+Buổi chiều, tôi đến một phòng khám gần nhà. Tôi chờ khoảng bốn mươi phút vì có nhiều bệnh nhân. Bác sĩ hỏi tôi vài câu và đo nhiệt độ. Ba mươi tám độ rưỡi.
+Bà ấy nói tôi bị cúm và kê cho tôi ít thuốc. Bà dặn tôi uống nhiều nước, ăn đồ mềm và nghỉ hai ngày. Tôi cũng phải mang giấy chứng nhận y tế đến phòng nhân sự khi đi làm lại. Sau ba ngày, tôi thấy khoẻ hơn nhiều.
+
+@@ Moving to a New Room | Chuyển sang phòng trọ mới
+Last month my friend and I moved to a new room. Our old room was small and dark, and it was far from the factory. We had to get up very early every morning.
+The new room is bigger and brighter. It has a window, a small kitchen and its own bathroom. The rent is a little more expensive, but we share it, so it is not a problem.
+The best thing is that the factory is only ten minutes away by bike. Now I can sleep thirty minutes longer. The landlady is friendly too. She lives downstairs and sometimes gives us fruit from her garden.
+==
+Tháng trước tôi và bạn chuyển sang một phòng trọ mới. Phòng cũ nhỏ và tối, lại xa nhà máy. Sáng nào chúng tôi cũng phải dậy rất sớm.
+Phòng mới rộng và sáng hơn. Có cửa sổ, một bếp nhỏ và nhà vệ sinh riêng. Tiền thuê đắt hơn một chút, nhưng chúng tôi chia nhau nên không thành vấn đề.
+Điều tuyệt nhất là đi xe đạp đến nhà máy chỉ mất mười phút. Giờ tôi được ngủ thêm ba mươi phút. Bà chủ nhà cũng thân thiện. Bà ở tầng dưới và thỉnh thoảng cho chúng tôi hoa quả trong vườn.
+
+@@ A Lost Wallet | Chiếc ví bị mất
+Yesterday evening, Tuan was walking home from work when he saw a brown wallet on the ground. Inside there was some money, a bank card and an ID card with the name Pham Van Hai.
+Tuan didn't know this man, but the address on the card was near the factory. So he decided to take the wallet there. When he arrived, an old man opened the door. He was very surprised and happy. He said he had looked for the wallet all afternoon.
+The man wanted to give Tuan some money, but Tuan said no. "I'm just happy I could help," he said. The next day, the man came to the factory gate with a big bag of oranges for Tuan and his team.
+==
+Tối hôm qua, Tuấn đang đi bộ từ chỗ làm về thì thấy một chiếc ví màu nâu dưới đất. Bên trong có ít tiền, một thẻ ngân hàng và một thẻ căn cước tên Phạm Văn Hải.
+Tuấn không quen người này, nhưng địa chỉ trên thẻ ở gần nhà máy. Vì vậy anh quyết định mang ví đến đó. Khi anh tới, một ông cụ ra mở cửa. Ông rất ngạc nhiên và vui mừng. Ông nói đã tìm chiếc ví cả buổi chiều.
+Ông muốn đưa Tuấn ít tiền nhưng Tuấn từ chối. "Cháu chỉ vui vì giúp được thôi," anh nói. Hôm sau, ông cụ đến cổng nhà máy với một túi cam to cho Tuấn và cả tổ.
+
+@@ Email: Asking for a Day Off | Email: Xin nghỉ một ngày
+Dear Ms. Hoa,
+I am writing to ask for a day off on Friday, 14 November. My younger brother is getting married that day, and I need to help my family with the wedding.
+I have already talked to Minh, and he can do my work on Line 2 that day. I will also finish my weekly report on Thursday afternoon, so there will be no problem with the schedule.
+Please let me know if this is OK. Thank you very much.
+Best regards,
+Nguyen Thi Thu
+==
+Kính gửi chị Hoa,
+Em viết thư này để xin nghỉ một ngày vào thứ Sáu, 14 tháng 11. Hôm đó em trai em cưới, và em cần giúp gia đình lo đám cưới.
+Em đã nói chuyện với Minh, và bạn ấy có thể làm thay việc của em ở chuyền 2 hôm đó. Em cũng sẽ hoàn thành báo cáo tuần vào chiều thứ Năm, nên lịch làm việc sẽ không bị ảnh hưởng.
+Chị cho em biết có được không ạ. Em cảm ơn chị nhiều.
+Trân trọng,
+Nguyễn Thị Thu

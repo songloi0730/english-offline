@@ -1,0 +1,72 @@
+# Câu luyện chọn đúng dạng từ. Cú pháp: câu có ------- | ĐÁP ÁN ĐÚNG | nhiễu | nhiễu | nhiễu // giải thích
+# Đáp án đúng luyện viết ở vị trí đầu; giao diện tự xáo. Mỗi câu chỉ được MỘT phương án đúng.
+## Danh từ (sau a/the/tính từ sở hữu, sau giới từ, làm chủ ngữ)
+The ------- of the new line will take three weeks. | installation | install | installed | installing // Sau "The" và trước "of" cần danh từ.
+Please read the safety ------- before you start the machine. | instructions | instruct | instructive | instructed // Sau "the safety" (danh từ ghép) cần danh từ: safety instructions.
+We need your ------- before we can order the parts. | approval | approve | approved | approves // Sau tính từ sở hữu "your" cần danh từ.
+The ------- of this sensor is very high. | accuracy | accurate | accurately | inaccurate // Sau "The", trước "of" cần danh từ; danh từ của accurate là accuracy.
+Customer ------- is our top priority. | satisfaction | satisfy | satisfied | satisfactory // "Customer satisfaction" – danh từ ghép làm chủ ngữ.
+There has been a significant ------- in production costs. | reduction | reduce | reduced | reducing // Sau mạo từ + tính từ (a significant) cần danh từ.
+All ------- must wear safety glasses in this area. | employees | employ | employment | employed // Chủ ngữ chỉ người, số nhiều (must wear) → employees.
+The company is looking for an experienced quality -------. | inspector | inspect | inspection | inspected // "an experienced quality …" chỉ một NGƯỜI được tuyển → inspector.
+Regular ------- helps prevent machine breakdowns. | maintenance | maintain | maintained | maintains // Chủ ngữ của câu cần danh từ.
+The supplier gave us a detailed ------- of the problem. | explanation | explain | explanatory | explained // Sau "a detailed" cần danh từ.
+Thank you for your quick -------. | response | respond | responsive | responded // Sau "your quick" cần danh từ.
+The new policy has been in ------- since January. | effect | affect | effective | effectively // "be in effect" = có hiệu lực; sau giới từ cần danh từ.
+Applicants must have a ------- in electrical engineering. | qualification | qualify | qualified | qualifying // Sau "a" cần danh từ.
+Our main ------- in the region is a Korean company. | competitor | compete | competitive | competitively // Chủ ngữ chỉ một công ty (đối thủ) → competitor.
+The ------- of the meeting is to discuss the new schedule. | purpose | purposeful | purposely | purposed // Sau "The" cần danh từ.
+We are proud of the ------- of our products. | reliability | rely | reliable | reliably // Sau "the" và trước "of" cần danh từ.
+## Tính từ (trước danh từ, sau be/become/seem/remain)
+This is an ------- way to reduce waste. | effective | effect | effectively | effectiveness // Trước danh từ "way" cần tính từ.
+The results of the test were very -------. | satisfactory | satisfy | satisfaction | satisfactorily // Sau "were very" cần tính từ; kết quả "đạt yêu cầu" → satisfactory.
+The manager was ------- with the team's performance. | satisfied | satisfy | satisfaction | satisfying // Người cảm thấy hài lòng → satisfied.
+All personal information is kept strictly -------. | confidential | confidence | confidentially | confide // "kept + tính từ": giữ bảo mật → confidential.
+Please make sure the area is ------- before you leave. | clean | cleanly | cleanliness | cleaner // Sau "is" cần tính từ.
+We offer ------- prices and fast delivery. | competitive | compete | competition | competitively // Trước danh từ "prices" cần tính từ.
+The new software is not ------- with our old computers. | compatible | compatibility | compatibly | incompatibly // Sau "is not" cần tính từ.
+This machine is more ------- than the old one. | reliable | rely | reliability | reliably // "more … than" + tính từ sau to be.
+The instructions are ------- to understand. | easy | ease | easily | easiness // Sau "are" cần tính từ: easy to understand.
+Only ------- staff may enter the server room. | authorized | authorize | authorization | authority // Trước danh từ "staff" cần tính từ (phân từ): authorized staff.
+Please return the ------- parts to the supplier. | defective | defect | defectively | defects // Trước danh từ "parts" cần tính từ: defective parts (linh kiện lỗi).
+The training course was very -------. | informative | inform | information | informatively // Sau "was very" cần tính từ.
+The new layout makes the work area much more -------. | spacious | space | spaciously | spaciousness // make + O + tính từ.
+It is ------- to wear gloves when handling chemicals. | necessary | necessity | necessarily | necessitate // It is + tính từ + to V.
+The engineer gave us some ------- advice. | helpful | help | helpfully | helpfulness // Trước danh từ "advice" cần tính từ.
+## Trạng từ (bổ nghĩa động từ, tính từ, phân từ, cả câu)
+The machine is running -------. | smoothly | smooth | smoothness | smoothed // Bổ nghĩa động từ "is running" → trạng từ.
+Please check each part -------. | carefully | careful | care | carefulness // Bổ nghĩa động từ "check" → trạng từ.
+Sales increased ------- last quarter. | significantly | significant | significance | signify // Bổ nghĩa động từ "increased" → trạng từ.
+The new process is ------- faster than the old one. | considerably | considerable | consideration | consider // Bổ nghĩa cho tính từ so sánh "faster" → trạng từ.
+The report was ------- written. | clearly | clear | clarity | clarify // Bổ nghĩa phân từ "written" → trạng từ.
+The system will restart -------. | automatically | automatic | automation | automate // Bổ nghĩa động từ "restart" → trạng từ.
+-------, the shipment arrived on time. | Fortunately | Fortunate | Fortune | Fortunes // Bổ nghĩa cả câu, đứng đầu + dấu phẩy → trạng từ.
+The two departments work ------- on this project. | closely | close | closeness | closed // Bổ nghĩa động từ "work" (làm việc chặt chẽ) → trạng từ.
+The parts were ------- packed to avoid damage. | securely | secure | security | secured // Đứng giữa "were" và "packed" bổ nghĩa phân từ → trạng từ.
+Our sales team responded ------- to the complaint. | promptly | prompt | promptness | prompted // Bổ nghĩa động từ "responded" → trạng từ.
+The factory operates ------- of the local power supply. | independently | independent | independence | depend // "operate independently of" = hoạt động độc lập với; bổ nghĩa động từ.
+The machine was ------- damaged during shipping. | slightly | slight | slightness | slighted // Bổ nghĩa phân từ "damaged" → trạng từ.
+## Động từ (sau to, sau động từ khuyết thiếu, sau chủ ngữ)
+We need to ------- the cost of materials. | reduce | reduction | reduced | reducing // Sau "to" cần động từ nguyên mẫu.
+The supervisor will ------- the new operators next week. | train | training | trainer | trainee // Sau "will" cần động từ nguyên mẫu.
+Please ------- your password every three months. | change | changeable | changes | changing // Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu.
+The new system should ------- productivity by 10%. | improve | improvement | improved | improving // Sau "should" cần động từ nguyên mẫu.
+Our engineers ------- every machine before delivery. | inspect | inspection | inspector | inspecting // Chủ ngữ số nhiều + động từ hiện tại đơn.
+The software allows users to ------- reports easily. | create | creation | creative | creatively // allow + O + to V.
+We must ------- with all safety regulations. | comply | compliance | compliant | compliantly // Sau "must" cần động từ nguyên mẫu; comply with = tuân thủ.
+## Người hay vật? Danh từ nào?
+The ------- of the new factory took two years. | construction | constructor | constructive | construct // Việc xây dựng (sự việc) → construction.
+Please contact your sales ------- for more details. | representative | representation | represent | representatively // Người đại diện bán hàng → representative (danh từ chỉ người).
+The ------- of this equipment is very high. | productivity | product | produce | productive // "năng suất" của thiết bị → productivity.
+This ------- is made of stainless steel. | product | production | productivity | productive // "Sản phẩm này" – một vật đếm được → product.
+Each ------- must attend the safety training. | trainee | training | train | trainable // Người được đào tạo (each + số ít, người) → trainee.
+We received ------- for the overtime work. | permission | permit | permissive | permitted // Sau "received" cần danh từ; được phép → permission.
+The ------- of electricity rose sharply this winter. | consumption | consume | consumer | consumable // Lượng điện TIÊU THỤ → consumption (không phải người tiêu dùng).
+## Tính từ dễ nhầm
+We need an ------- solution that saves money. | economical | economic | economics | economy // Tiết kiệm (tốn ít tiền) → economical; economic = thuộc nền kinh tế.
+The country's ------- growth slowed last year. | economic | economical | economically | economist // Tăng trưởng KINH TẾ → economic.
+The difference between the two samples is -------. | considerable | considerate | considerably | consideration // Đáng kể → considerable; considerate = chu đáo (người).
+The test results were ------- with our expectations. | consistent | consist | consistency | consistently // be consistent with = phù hợp, nhất quán với.
+The training was ------- for all new staff. | beneficial | benefit | beneficially | beneficiary // Sau "was" cần tính từ: có lợi.
+The engineer is ------- in robot programming. | experienced | experience | experiencing | experiential // be experienced in = có kinh nghiệm về.
+The presentation was very -------, and everyone listened carefully. | interesting | interested | interest | interestingly // Bài thuyết trình GÂY hứng thú → -ing.

@@ -1,0 +1,103 @@
+# Lỗi người Việt hay mắc khi nói / viết tiếng Anh (tab "Lỗi hay mắc").
+# Cú pháp: "## Nhóm" mở nhóm; mỗi lỗi MỘT dòng:  - câu sai | câu đúng | dịch | giải thích
+# Câu sai chỉ sai một chỗ; câu đúng chỉ sửa đúng chỗ đó (bài luyện cho chọn giữa hai câu).
+# Giải thích viết được **in đậm**. Cụm giới từ đã có ở tab Giới từ (wait for, reply to…) thì không đưa vào đây.
+
+## Dịch từng chữ từ tiếng Việt
+- I very like this job. | I really like this job. | Tôi rất thích công việc này. | "very" chỉ đứng trước tính từ / trạng từ (very good, very fast), không đứng trước động từ. Với động từ dùng **really like** hoặc **like … very much**.
+- I am agree with you. | I agree with you. | Tôi đồng ý với anh. | **agree** đã là động từ nên không thêm am / is / are. Tương tự: I understand, I know (không nói "I am understand").
+- It has many people in the canteen. | There are many people in the canteen. | Trong căng tin có nhiều người. | "Có" theo nghĩa tồn tại ở đâu đó → **there is / there are**. "have" chỉ dùng khi ai / cái gì sở hữu: The canteen has 50 tables.
+- Open the light, please. | Turn on the light, please. | Làm ơn bật đèn. | Đèn, máy, quạt: **turn on / turn off** (hoặc switch on / off). "open" là mở cửa, mở hộp, mở file.
+- How to say this in English? | How do you say this in English? | Câu này nói bằng tiếng Anh thế nào? | Câu hỏi phải có trợ động từ: **How do you …?** "How to …" chỉ dùng làm tiêu đề: How to change the filter.
+- The price of this part is very expensive. | This part is very expensive. | Linh kiện này rất đắt. | "Đắt / rẻ" là tính chất của **món hàng**. Nói về giá thì dùng high / low: The price is very high.
+- I don't have time for do it. | I don't have time to do it. | Tôi không có thời gian làm việc đó. | Sau **time** dùng **to + V**: time to do it. "for" chỉ đi với danh từ: time for lunch.
+- You can speak English? | Can you speak English? | Anh nói được tiếng Anh không? | Câu hỏi phải **đảo trợ động từ lên trước chủ ngữ**: Can you …? Tiếng Việt giữ nguyên thứ tự rồi thêm "không" ở cuối nên hay quên đảo.
+- Why you are late? | Why are you late? | Sao anh đến muộn? | Sau từ hỏi (why, where, what, when…) vẫn phải đảo: **Why are you …?**
+- I very sorry. | I'm very sorry. | Tôi rất xin lỗi. | **sorry** là tính từ nên cần động từ to be: I **am** sorry. Tương tự: I am tired, I am busy.
+- I go to work by my motorbike. | I go to work on my motorbike. | Tôi đi làm bằng xe máy của tôi. | **by + phương tiện, không kèm từ nào khác**: by motorbike, by bus. Có my / the thì dùng **on** my motorbike, **in** my car.
+
+## Thì & dạng động từ
+- He go to work at seven. | He goes to work at seven. | Anh ấy đi làm lúc bảy giờ. | Hiện tại đơn, chủ ngữ ngôi 3 số ít (he, she, it, the machine) → động từ thêm **-s / -es**.
+- She don't know the password. | She doesn't know the password. | Cô ấy không biết mật khẩu. | Ngôi 3 số ít dùng **doesn't**; don't dành cho I / you / we / they.
+- Yesterday I go to the supplier. | Yesterday I went to the supplier. | Hôm qua tôi đến nhà cung cấp. | Tiếng Việt chỉ cần "hôm qua", động từ không đổi. Tiếng Anh phải **đổi động từ sang quá khứ**: go → went.
+- Did you went to the meeting? | Did you go to the meeting? | Anh có đi họp không? | Đã có **did** thì động từ chính trở về **nguyên mẫu**: did … go, didn't … go.
+- I have finished it yesterday. | I finished it yesterday. | Tôi đã làm xong việc đó hôm qua. | Có mốc thời gian quá khứ cụ thể (yesterday, last week, in 2020) → dùng **quá khứ đơn**, không dùng have + V3.
+- I work here since 2020. | I have worked here since 2020. | Tôi làm ở đây từ năm 2020. | Việc bắt đầu trong quá khứ và vẫn còn đến giờ → **have / has + V3** (hiện tại hoàn thành).
+- I have worked here since three years. | I have worked here for three years. | Tôi đã làm ở đây được ba năm. | **for + khoảng thời gian** (three years, two hours), **since + mốc thời gian** (2020, last May, Monday).
+- The machine is broke. | The machine is broken. | Máy bị hỏng. | Tính từ "hỏng" là **broken** (V3 của break). "broke" là quá khứ đơn, hoặc nghĩa lóng là "hết tiền".
+- These parts was made in Japan. | These parts were made in Japan. | Các chi tiết này được sản xuất ở Nhật. | Chủ ngữ số nhiều → **were**; số ít → was.
+- The report must finish today. | The report must be finished today. | Báo cáo phải xong trong hôm nay. | Báo cáo không tự làm được → dùng bị động: **must be + V3**.
+- I'm used to work night shifts. | I'm used to working night shifts. | Tôi quen làm ca đêm rồi. | **be used to + V-ing** = đã quen với việc gì. (used to + V nguyên mẫu = trước đây từng.)
+- If it will rain tomorrow, we will cancel the trip. | If it rains tomorrow, we will cancel the trip. | Nếu mai trời mưa, chúng tôi sẽ huỷ chuyến đi. | Vế **if** nói về tương lai vẫn dùng **hiện tại đơn**; will chỉ nằm ở vế kết quả.
+- If I were you, I will ask the manager. | If I were you, I would ask the manager. | Nếu tôi là anh, tôi sẽ hỏi quản lý. | Điều kiện không có thật (If I were…) → vế sau dùng **would + V**.
+- Let him to check the machine. | Let him check the machine. | Để anh ấy kiểm tra máy. | Sau **let / make + người** dùng **V nguyên mẫu**, không có to.
+- I can to fix it. | I can fix it. | Tôi sửa được. | Sau **can / must / should / will / may** là **V nguyên mẫu**, không có to.
+- I suggest you to restart the PC. | I suggest that you restart the PC. | Tôi đề nghị anh khởi động lại máy tính. | **suggest** không đi với "người + to V". Dùng **suggest (that) + S + V** hoặc **suggest + V-ing**: I suggest restarting the PC.
+
+## Danh từ đếm được / không đếm được
+- We need more equipments. | We need more equipment. | Chúng tôi cần thêm thiết bị. | **equipment** không đếm được: không thêm -s, không dùng "an". Muốn đếm: two pieces of equipment, hoặc dùng từ cụ thể: two machines.
+- Can you give me some informations? | Can you give me some information? | Anh cho tôi xin ít thông tin được không? | **information** không đếm được, luôn ở dạng số ít.
+- He gave me many advices. | He gave me a lot of advice. | Anh ấy cho tôi nhiều lời khuyên. | **advice** không đếm được → a lot of / some advice, a piece of advice. (advise là động từ.)
+- We bought two new softwares. | We bought two new software programs. | Chúng tôi mua hai phần mềm mới. | **software** không đếm được. Muốn đếm: programs, applications.
+- Thank you for your feedbacks. | Thank you for your feedback. | Cảm ơn anh đã góp ý. | **feedback** không đếm được, không thêm -s.
+- How many money do we need? | How much money do we need? | Chúng ta cần bao nhiêu tiền? | **money** không đếm được → **how much**. How many chỉ đi với danh từ số nhiều: how many parts.
+- This is a good news. | This is good news. | Đây là tin tốt. | **news** không đếm được dù có đuôi -s: The news **is** good.
+- We have many trainings this month. | We have many training sessions this month. | Tháng này có nhiều buổi đào tạo. | **training** không đếm được. Đếm số buổi: training sessions, training courses.
+- Our staffs are very friendly. | Our staff members are very friendly. | Nhân viên của chúng tôi rất thân thiện. | **staff** là cả đội ngũ, không thêm -s. Nói từng người: staff members, employees.
+- The flood caused many damages. | The flood caused a lot of damage. | Trận lụt gây nhiều thiệt hại. | **damage** (thiệt hại) không đếm được. **damages** có -s là tiền bồi thường do toà án tuyên.
+- We did many researches. | We did a lot of research. | Chúng tôi đã nghiên cứu nhiều. | **research** không đếm được → a lot of research, some research.
+
+## Mạo từ a / an / the
+- I am engineer. | I am an engineer. | Tôi là kỹ sư. | Nói nghề nghiệp của một người: **a / an + nghề** (a technician, an operator).
+- The machine has error. | The machine has an error. | Máy đang bị lỗi. | **error** đếm được, số ít → cần **a / an** (hoặc dùng số nhiều: errors).
+- Please give me a M6 screw. | Please give me an M6 screw. | Đưa tôi một con vít M6. | Chọn a / an theo **âm đọc đầu tiên**, không theo chữ cái: M đọc /em/ bắt đầu bằng nguyên âm → **an** M6, an LED, an HMI.
+- He is a honest man. | He is an honest man. | Anh ấy là người trung thực. | h trong honest, hour **câm** → bắt đầu bằng nguyên âm → **an** honest, an hour.
+- She studied at an university. | She studied at a university. | Cô ấy học đại học. | university đọc /juː/ (bắt đầu bằng phụ âm /j/) → **a** university, a USB, a user.
+- The life in the city is busy. | Life in the city is busy. | Cuộc sống ở thành phố bận rộn. | Nói chung chung về một khái niệm (life, safety, quality) → **không dùng the**.
+- I usually go to the bed at eleven. | I usually go to bed at eleven. | Tôi thường đi ngủ lúc 11 giờ. | Cụm cố định không có the: **go to bed, go to work, go home, at home**.
+
+## Thừa hoặc thiếu giới từ
+- We will discuss about the problem tomorrow. | We will discuss the problem tomorrow. | Mai chúng ta sẽ bàn về vấn đề này. | Động từ **discuss** đi thẳng với tân ngữ, không có about. (Danh từ thì có: a discussion about…)
+- Please contact with the supplier. | Please contact the supplier. | Vui lòng liên hệ nhà cung cấp. | Động từ **contact** không cần with. (Cụm danh từ: be in contact with.)
+- He entered into the room. | He entered the room. | Anh ấy bước vào phòng. | **enter** đã có nghĩa "vào". (enter into = bắt đầu một thoả thuận, hợp đồng.)
+- Can you explain me this alarm? | Can you explain this alarm to me? | Anh giải thích cho tôi báo động này được không? | **explain sth to sb** – không nói "explain me".
+- She married with an engineer. | She married an engineer. | Cô ấy cưới một kỹ sư. | **marry sb** (không có with); hoặc **get married to sb**.
+- Please return back the tool. | Please return the tool. | Vui lòng trả lại dụng cụ. | **return** đã có nghĩa "trả lại / quay lại" → back là thừa.
+- We lack of spare parts. | We lack spare parts. | Chúng tôi thiếu phụ tùng. | Động từ **lack** không có of. Danh từ thì có: a lack of spare parts.
+- I arrived to the factory at seven. | I arrived at the factory at seven. | Tôi đến nhà máy lúc 7 giờ. | **arrive at** + toà nhà, địa điểm cụ thể; **arrive in** + thành phố, đất nước. Không dùng arrive to.
+- Let's meet on next Monday. | Let's meet next Monday. | Thứ Hai tuần sau gặp nhau nhé. | Trước **next / last / this / every** không dùng giới từ: next Monday, last week, every day.
+- He mentioned about the delay. | He mentioned the delay. | Anh ấy có nhắc đến việc chậm trễ. | **mention** đi thẳng với tân ngữ, không có about.
+- All operators must attend to the training. | All operators must attend the training. | Mọi người vận hành phải tham dự buổi đào tạo. | **attend** = có mặt, tham dự. **attend to** = lo liệu, xử lý (attend to a customer).
+- Do not approach to the robot when it is running. | Do not approach the robot when it is running. | Không lại gần robot khi nó đang chạy. | **approach** (lại gần) đi thẳng với tân ngữ.
+- We need to emphasize on safety. | We need to emphasize safety. | Chúng ta cần nhấn mạnh vấn đề an toàn. | Động từ **emphasize** không có on. Danh từ thì có: put emphasis on safety.
+
+## Liên từ & cấu trúc câu
+- Although it is expensive, but we bought it. | Although it is expensive, we bought it. | Tuy đắt nhưng chúng tôi vẫn mua. | Tiếng Việt nói "tuy … nhưng …"; tiếng Anh chỉ dùng **một** từ nối: although …, … hoặc …, but …
+- Because the sensor was dirty, so the machine stopped. | Because the sensor was dirty, the machine stopped. | Vì cảm biến bẩn nên máy dừng. | "Vì … nên …" → tiếng Anh chỉ dùng **một**: because … hoặc …, so …
+- Despite of the rain, we finished on time. | Despite the rain, we finished on time. | Dù trời mưa, chúng tôi vẫn xong đúng hạn. | **despite** không có of; hoặc dùng **in spite of**.
+- Even the machine is new, it often stops. | Even though the machine is new, it often stops. | Dù máy mới nhưng hay dừng. | Trước một mệnh đề (S + V) dùng **even though**; "even" một mình không nối được hai mệnh đề.
+- I don't know what is this. | I don't know what this is. | Tôi không biết cái này là gì. | Câu hỏi nằm bên trong câu khác thì **không đảo**: what this is, where the office is.
+- Can you tell me where is the office? | Can you tell me where the office is? | Anh chỉ giúp văn phòng ở đâu được không? | Câu hỏi gián tiếp giữ thứ tự **S + V**.
+- The technician who he fixed the robot is here. | The technician who fixed the robot is here. | Người kỹ thuật đã sửa robot đang ở đây. | **who / which** đã thay cho chủ ngữ, không lặp lại he / it.
+- This is the machine which I told you about it. | This is the machine which I told you about. | Đây là cái máy tôi đã kể với anh. | **which** đã thay cho "it" → bỏ it.
+
+## So sánh & tính từ
+- The new machine is more faster. | The new machine is much faster. | Máy mới nhanh hơn nhiều. | Tính từ ngắn đã có **-er** thì không thêm more. Muốn nhấn mạnh: much faster.
+- This is the most biggest order this year. | This is the biggest order this year. | Đây là đơn hàng lớn nhất năm nay. | **-est** đã là "nhất" → bỏ most.
+- This line is very faster than line 2. | This line is much faster than line 2. | Chuyền này nhanh hơn chuyền 2 nhiều. | Trước so sánh hơn dùng **much / far / a lot**, không dùng very.
+- I am boring in the long meetings. | I am bored in the long meetings. | Tôi thấy chán trong những cuộc họp dài. | **bored** = (người) cảm thấy chán; **boring** = (cái gì) gây chán. "I am boring" nghĩa là "tôi là người nhạt nhẽo".
+- He is enough old to drive. | He is old enough to drive. | Anh ấy đủ tuổi lái xe. | Với tính từ: **tính từ + enough** (old enough); với danh từ: enough + danh từ (enough time).
+- The machine comes with a 2-years warranty. | The machine comes with a 2-year warranty. | Máy được bảo hành 2 năm. | Số + danh từ đứng trước một danh từ khác (làm tính từ) → danh từ **số ít**: a 2-year warranty, a 10-minute break, a 24-volt motor.
+- We ordered two hundreds parts. | We ordered two hundred parts. | Chúng tôi đặt hai trăm chi tiết. | Sau số đếm, **hundred / thousand / million** không thêm -s. (hundreds of = hàng trăm.)
+
+## Email & công việc
+- Please find the attach file. | Please find the attached file. | Gửi kèm file. | Tính từ "đính kèm" là **attached** (V3). Cũng có thể viết: I have attached the file.
+- Sorry for late reply. | Sorry for the late reply. | Xin lỗi vì trả lời muộn. | "reply" là danh từ đếm được, số ít → cần **the / my**: Sorry for my late reply.
+- I look forward to hear from you. | I look forward to hearing from you. | Mong nhận được phản hồi của anh. | Trong **look forward to**, "to" là giới từ → sau nó là **V-ing**.
+- Dear Mr. John, | Dear Mr. Smith, | Kính gửi ông Smith, | **Mr / Ms + họ** (Smith), không + tên (John). Thân hơn thì chỉ ghi tên: Dear John,
+- Thanks for your kindly support. | Thanks for your kind support. | Cảm ơn sự hỗ trợ nhiệt tình của anh. | Trước danh từ (support) cần **tính từ**: kind. "kindly" là trạng từ.
+- I will send you the report in two days later. | I will send you the report in two days. | Hai ngày nữa tôi sẽ gửi báo cáo. | Nói tương lai: **in + khoảng thời gian** (in two days). "two days later" dùng khi kể chuyện quá khứ.
+- Please revert to me as soon as possible. | Please reply to me as soon as possible. | Vui lòng trả lời tôi sớm nhất có thể. | **revert** nghĩa chính là "trở lại trạng thái cũ" (revert to the old settings). Nghĩa "trả lời" chỉ dùng ở một vài nước châu Á, người đọc nơi khác dễ hiểu nhầm – nên dùng **reply / get back to me**.
+- I would like to inform that the machine is ready. | I would like to inform you that the machine is ready. | Tôi xin thông báo là máy đã sẵn sàng. | **inform** phải có người nhận: inform **sb** that…
+- OK, I will send it for you. | OK, I will send it to you. | Được, tôi sẽ gửi cho anh. | Gửi đến ai: **send sth to sb** (hoặc send sb sth). "for you" nghĩa là làm thay cho anh.
+- Please confirm me the delivery date. | Please confirm the delivery date. | Vui lòng xác nhận ngày giao hàng. | **confirm sth** – không nói "confirm me". Muốn nhắc người: Please confirm the date with me.

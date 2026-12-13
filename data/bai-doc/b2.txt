@@ -1,0 +1,71 @@
+@@ The Hidden Cost of Downtime | Chi phí ẩn của thời gian dừng máy
+When a production line stops, most people think only about the units that were not produced. However, the real cost of downtime is usually much higher than the value of the lost output.
+Workers who are waiting still need to be paid, and overtime may be required later to catch up. If delivery dates are missed, the company may have to pay penalties or send goods by air, which is far more expensive than shipping by sea. In the worst case, an important customer might decide to move its orders to a competitor.
+For this reason, many factories now measure Overall Equipment Effectiveness, or OEE. This figure combines three factors: how long the machine was available, how fast it ran compared with its ideal speed, and what percentage of the products met the quality standard. A world-class OEE is often said to be around 85 percent, although few factories actually reach that level.
+Improving OEE rarely requires expensive new machines. In many cases, the biggest gains come from simple actions: shorter model changes, better preventive maintenance and faster responses when an alarm occurs.
+==
+Khi một chuyền sản xuất dừng, phần lớn mọi người chỉ nghĩ đến số sản phẩm không làm ra. Tuy nhiên, chi phí thực của thời gian dừng máy thường cao hơn nhiều so với giá trị sản lượng bị mất.
+Công nhân phải chờ vẫn được trả lương, và sau đó có thể phải tăng ca để bù. Nếu trễ ngày giao hàng, công ty có thể phải trả tiền phạt hoặc gửi hàng bằng đường hàng không, đắt hơn rất nhiều so với đường biển. Trường hợp xấu nhất, một khách hàng quan trọng có thể chuyển đơn hàng sang đối thủ.
+Vì vậy, nhiều nhà máy hiện nay đo Hiệu suất thiết bị tổng thể, hay OEE. Con số này kết hợp ba yếu tố: máy sẵn sàng hoạt động trong bao lâu, chạy nhanh thế nào so với tốc độ lý tưởng, và bao nhiêu phần trăm sản phẩm đạt tiêu chuẩn chất lượng. OEE đẳng cấp thế giới thường được cho là khoảng 85 phần trăm, dù ít nhà máy thực sự đạt mức đó.
+Cải thiện OEE hiếm khi cần máy mới đắt tiền. Trong nhiều trường hợp, cải thiện lớn nhất đến từ những việc đơn giản: đổi mã hàng nhanh hơn, bảo trì phòng ngừa tốt hơn và phản ứng nhanh hơn khi có báo động.
+
+@@ Memo: New Visitor Policy | Thông báo nội bộ: Quy định khách mới
+To: All Department Managers
+From: Facilities and Security
+Subject: Updated visitor procedure, effective 1 September
+Following the customer audit in July, the visitor procedure has been revised to protect product information and improve safety on the production floor.
+All visitors, including suppliers and contractors, must now be registered in the online system at least one working day before their visit. On arrival, they will be asked to show photo identification and will receive a temporary badge, which must be worn at all times and returned before leaving.
+Visitors are not permitted to take photographs inside the production buildings unless written approval has been obtained from the Quality Manager. In addition, every visitor must be accompanied by the employee who invited them. Should a visitor need to enter a restricted area, such as the clean room, a short safety briefing will be given by the area supervisor.
+Managers are asked to share this information with their teams and with any external partners who visit regularly. Questions about the new procedure should be directed to the security office.
+==
+Gửi: Trưởng các bộ phận
+Từ: Phòng Cơ sở vật chất và An ninh
+Chủ đề: Quy trình đón khách cập nhật, áp dụng từ 1 tháng 9
+Sau đợt đánh giá của khách hàng hồi tháng 7, quy trình đón khách đã được sửa đổi để bảo vệ thông tin sản phẩm và nâng cao an toàn trong xưởng sản xuất.
+Mọi khách, kể cả nhà cung cấp và nhà thầu, giờ phải được đăng ký trên hệ thống trực tuyến ít nhất một ngày làm việc trước chuyến thăm. Khi đến, họ sẽ được yêu cầu xuất trình giấy tờ có ảnh và nhận thẻ tạm, phải đeo suốt thời gian ở nhà máy và trả lại trước khi ra về.
+Khách không được chụp ảnh trong các toà nhà sản xuất trừ khi có chấp thuận bằng văn bản của Trưởng phòng Chất lượng. Ngoài ra, mọi khách phải có nhân viên mời họ đi cùng. Nếu khách cần vào khu vực hạn chế như phòng sạch, tổ trưởng khu vực sẽ hướng dẫn an toàn ngắn.
+Đề nghị các trưởng bộ phận phổ biến thông tin này cho nhóm mình và các đối tác bên ngoài hay đến làm việc. Câu hỏi về quy trình mới xin gửi về phòng an ninh.
+
+@@ Learning a Language at Work | Học ngoại ngữ ở chỗ làm
+Research on adult learning suggests that people remember new words much better when they use them in real situations. For employees in international companies, the workplace itself can therefore be an excellent classroom.
+Instead of memorising long lists, learners can start with the language they meet every day: the labels on machines, the messages on screens and the phrases used in meetings. Because these words appear again and again, they are reviewed naturally, which is exactly what memory research recommends.
+Short, regular practice is also more effective than occasional long sessions. Fifteen minutes a day with flashcards, followed by a quick review the next morning, tends to produce better results than three hours on a Sunday. The key is to test yourself rather than simply reread: trying to recall a word, even unsuccessfully, strengthens the memory.
+Finally, mistakes should not be feared. Colleagues who speak the language well are usually happy to help, and every correction is a small lesson that is hard to forget.
+==
+Các nghiên cứu về việc học của người lớn cho thấy người ta nhớ từ mới tốt hơn nhiều khi dùng chúng trong tình huống thật. Với nhân viên ở các công ty quốc tế, vì thế, chính nơi làm việc có thể là một lớp học tuyệt vời.
+Thay vì học thuộc những danh sách dài, người học có thể bắt đầu với ngôn ngữ họ gặp hằng ngày: nhãn trên máy, thông báo trên màn hình và các câu nói trong cuộc họp. Vì những từ này xuất hiện lặp đi lặp lại, chúng được ôn một cách tự nhiên, đúng như nghiên cứu về trí nhớ khuyên.
+Luyện ngắn mà đều đặn cũng hiệu quả hơn những buổi dài thỉnh thoảng mới học. Mười lăm phút mỗi ngày với thẻ ghi nhớ, kèm ôn nhanh vào sáng hôm sau, thường cho kết quả tốt hơn ba tiếng vào Chủ nhật. Điều cốt lõi là tự kiểm tra thay vì chỉ đọc lại: cố nhớ ra một từ, kể cả khi không nhớ được, cũng làm trí nhớ vững hơn.
+Cuối cùng, đừng sợ mắc lỗi. Đồng nghiệp giỏi ngoại ngữ thường sẵn lòng giúp, và mỗi lần được sửa là một bài học nhỏ khó quên.
+
+@@ Choosing a New Supplier | Chọn nhà cung cấp mới
+Our purchasing team was recently asked to find a second supplier for aluminium frames, because the current supplier had struggled to meet our delivery schedule for several months.
+Three companies submitted quotations. The cheapest offer came from a supplier overseas, but its lead time was eight weeks and the minimum order quantity was very high. The second company was located nearby and could deliver within five days; however, its price was about twelve percent higher than the others.
+Before making a decision, the team visited the two most promising factories. They inspected the production equipment, reviewed quality records and asked how each company dealt with customer complaints. In the end, they selected the local supplier. Although the unit price was higher, the shorter lead time meant that we could keep much less stock in our warehouse, which reduced the total cost.
+The decision shows that the lowest price is not always the best value. Delivery reliability, quality and communication matter just as much.
+==
+Nhóm mua hàng của chúng tôi gần đây được yêu cầu tìm nhà cung cấp thứ hai cho khung nhôm, vì nhà cung cấp hiện tại đã khó đáp ứng lịch giao hàng trong vài tháng.
+Ba công ty gửi báo giá. Giá rẻ nhất đến từ một nhà cung cấp nước ngoài, nhưng thời gian giao hàng là tám tuần và số lượng đặt tối thiểu rất cao. Công ty thứ hai ở gần và có thể giao trong năm ngày; tuy nhiên, giá cao hơn những nơi khác khoảng mười hai phần trăm.
+Trước khi quyết định, nhóm đã đến thăm hai nhà máy triển vọng nhất. Họ xem thiết bị sản xuất, xem hồ sơ chất lượng và hỏi mỗi công ty xử lý khiếu nại khách hàng thế nào. Cuối cùng, họ chọn nhà cung cấp trong nước. Dù đơn giá cao hơn, thời gian giao ngắn hơn giúp chúng tôi giữ ít tồn kho hơn nhiều, nhờ vậy giảm tổng chi phí.
+Quyết định này cho thấy giá thấp nhất không phải lúc nào cũng là giá trị tốt nhất. Độ tin cậy giao hàng, chất lượng và giao tiếp cũng quan trọng không kém.
+
+@@ Energy Saving in the Factory | Tiết kiệm năng lượng trong nhà máy
+Electricity is one of the largest operating costs in our plant, and prices have risen sharply over the past two years. Last quarter, management launched a programme to reduce energy use by ten percent without affecting output.
+The first step was to find out where the energy actually goes. Meters were installed on the main machines, and the data revealed some surprises. Compressed air turned out to be the biggest waste: small leaks in pipes and fittings were losing almost a third of the air the compressors produced, even at night when the lines were stopped.
+Fixing the leaks cost very little, yet it cut the compressors' electricity use by twenty percent. Other measures included switching off machines during long breaks, replacing old lights with LEDs and raising the air-conditioning temperature in the offices by one degree.
+After three months, total consumption had fallen by eleven percent. The team is now encouraging every employee to report leaks or equipment left running when it is not needed.
+==
+Điện là một trong những chi phí vận hành lớn nhất của nhà máy, và giá đã tăng mạnh trong hai năm qua. Quý trước, ban lãnh đạo khởi động chương trình giảm 10 phần trăm năng lượng sử dụng mà không ảnh hưởng sản lượng.
+Bước đầu tiên là tìm hiểu năng lượng thực sự đi đâu. Đồng hồ đo được lắp trên các máy chính, và dữ liệu cho thấy vài điều bất ngờ. Khí nén hoá ra là lãng phí lớn nhất: những chỗ rò nhỏ ở ống và khớp nối làm mất gần một phần ba lượng khí máy nén tạo ra, kể cả ban đêm khi chuyền đã dừng.
+Sửa chỗ rò tốn rất ít tiền mà giảm hai mươi phần trăm điện của máy nén. Các biện pháp khác gồm tắt máy trong những lúc nghỉ dài, thay đèn cũ bằng đèn LED và tăng nhiệt độ điều hoà ở văn phòng thêm một độ.
+Sau ba tháng, tổng tiêu thụ giảm mười một phần trăm. Nhóm giờ khuyến khích mọi nhân viên báo khi thấy rò khí hay thiết bị bật khi không cần.
+
+@@ Customer Complaint and 8D Report | Khiếu nại khách hàng và báo cáo 8D
+In March, a customer reported that some of the connectors we had delivered were difficult to plug in. Out of 20,000 pieces, about 150 were affected.
+Our quality team immediately formed a group and followed the 8D method, a structured approach for solving problems. As a temporary action, all connectors in stock were inspected, and the customer received replacement parts within 48 hours.
+To find the root cause, the team compared good and bad samples and checked the production data. They discovered that the defective parts had all been made on one mould during a night shift, when the cooling water temperature had been higher than normal. This had caused the parts to shrink slightly less than designed.
+The permanent solution was to add a temperature alarm to the cooling system and to include the water temperature in the operators' hourly checklist. Since then, the problem has not happened again, and the customer has accepted the report.
+==
+Tháng 3, một khách hàng báo rằng một số đầu nối chúng tôi giao rất khó cắm. Trong 20.000 chiếc, khoảng 150 chiếc bị ảnh hưởng.
+Nhóm chất lượng lập tức lập nhóm và làm theo phương pháp 8D, một cách tiếp cận có cấu trúc để giải quyết vấn đề. Biện pháp tạm thời là kiểm tra toàn bộ đầu nối trong kho, và khách hàng nhận hàng thay thế trong vòng 48 giờ.
+Để tìm nguyên nhân gốc, nhóm so sánh mẫu tốt và mẫu lỗi và kiểm tra dữ liệu sản xuất. Họ phát hiện các chi tiết lỗi đều được làm trên một khuôn trong một ca đêm, khi nhiệt độ nước làm mát cao hơn bình thường. Điều này làm chi tiết co ngót ít hơn thiết kế một chút.
+Giải pháp lâu dài là thêm báo động nhiệt độ cho hệ thống làm mát và đưa nhiệt độ nước vào danh mục kiểm tra hằng giờ của công nhân vận hành. Từ đó, lỗi không tái diễn, và khách hàng đã chấp nhận báo cáo.

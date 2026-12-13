@@ -1,0 +1,53 @@
+@@ My Day | Một ngày của tôi
+My name is Minh. I am twenty-five years old. I work in a factory near Bac Ninh. I am an operator on Line 2.
+I get up at six o'clock every day. I have breakfast with my sister. Then I go to work by bus. The bus is cheap and fast.
+Work starts at eight. We have a break at twelve. In the evening, I watch TV or study English for one hour. I like my job, but it is very tiring.
+==
+Tôi tên là Minh. Tôi hai mươi lăm tuổi. Tôi làm việc ở một nhà máy gần Bắc Ninh. Tôi là công nhân vận hành ở chuyền 2.
+Ngày nào tôi cũng dậy lúc sáu giờ. Tôi ăn sáng với em gái. Sau đó tôi đi làm bằng xe buýt. Xe buýt rẻ và nhanh.
+Công việc bắt đầu lúc tám giờ. Chúng tôi nghỉ lúc mười hai giờ. Buổi tối tôi xem ti vi hoặc học tiếng Anh một tiếng. Tôi thích công việc của mình, nhưng nó rất mệt.
+
+@@ Our Factory | Nhà máy của chúng tôi
+Our factory is big. There are four lines and two warehouses. About five hundred people work here.
+We make parts for phones and computers. The parts are very small, so we use cameras to check them.
+There is a canteen next to the main building. The food is good and not expensive. There is also a small shop and a parking area for motorbikes.
+==
+Nhà máy của chúng tôi rất lớn. Có bốn chuyền và hai kho. Khoảng năm trăm người làm việc ở đây.
+Chúng tôi làm linh kiện cho điện thoại và máy tính. Linh kiện rất nhỏ nên chúng tôi dùng camera để kiểm tra.
+Có một căng tin cạnh toà nhà chính. Đồ ăn ngon và không đắt. Còn có một cửa hàng nhỏ và một bãi đỗ xe máy.
+
+@@ At the Canteen | Ở căng tin
+It is twelve o'clock. Lan and Tuan are in the canteen. They are hungry.
+"What do you want to eat?" asks Lan. "I want rice and chicken," says Tuan. "And you?" "I want noodles and some fruit."
+They sit at a table near the window. The canteen is very busy today. After lunch, they drink some tea and talk about the weekend. Then they go back to work at one o'clock.
+==
+Bây giờ là mười hai giờ. Lan và Tuấn đang ở căng tin. Họ đói.
+"Cậu muốn ăn gì?" Lan hỏi. "Tớ muốn cơm và thịt gà," Tuấn nói. "Còn cậu?" "Tớ muốn ăn mì và một ít hoa quả."
+Họ ngồi ở một cái bàn gần cửa sổ. Hôm nay căng tin rất đông. Sau bữa trưa, họ uống trà và nói chuyện về cuối tuần. Rồi họ quay lại làm việc lúc một giờ.
+
+@@ The Safety Rules | Các quy định an toàn
+Please read these rules. Wear your shoes and gloves on the production floor. Do not run.
+Do not eat or drink near the machines. Keep your area clean. Put your phone in your locker.
+If you see a problem, stop and call your leader. If there is a fire, go out by the green door. Do not use the lift.
+==
+Vui lòng đọc các quy định này. Đi giày và đeo găng tay trong xưởng sản xuất. Không chạy.
+Không ăn uống gần máy. Giữ khu vực của bạn sạch sẽ. Để điện thoại trong tủ cá nhân.
+Nếu thấy có vấn đề, hãy dừng lại và gọi tổ trưởng. Nếu có cháy, ra ngoài bằng cửa màu xanh lá. Không dùng thang máy.
+
+@@ My Family | Gia đình tôi
+I live with my family in a small house. My father is a driver. My mother has a shop in the market. She sells clothes.
+I have one brother and one sister. My brother is a student at a university in Hanoi. My sister is only ten. She goes to school near our house.
+On Sundays, we have a big dinner together. My mother cooks fish and soup. We are happy.
+==
+Tôi sống với gia đình trong một ngôi nhà nhỏ. Bố tôi là lái xe. Mẹ tôi có một cửa hàng ở chợ. Mẹ bán quần áo.
+Tôi có một em trai và một em gái. Em trai tôi là sinh viên một trường đại học ở Hà Nội. Em gái tôi mới mười tuổi. Em ấy học ở trường gần nhà.
+Chủ nhật, cả nhà ăn tối cùng nhau. Mẹ nấu cá và canh. Chúng tôi rất vui.
+
+@@ A Message from the Leader | Tin nhắn của tổ trưởng
+Hi team, tomorrow is Saturday. We have work in the morning, from 8 a.m. to 12 p.m.
+Please come at 7:45. We need to clean the machines and check the boxes. Bring your gloves.
+Lunch is free. After lunch, you can go home. Thank you, and see you tomorrow! – Hoa
+==
+Chào cả tổ, mai là thứ Bảy. Chúng ta làm buổi sáng, từ 8 giờ đến 12 giờ trưa.
+Mọi người đến lúc 7 giờ 45 nhé. Chúng ta cần vệ sinh máy và kiểm tra các thùng. Mang theo găng tay.
+Bữa trưa miễn phí. Ăn trưa xong mọi người có thể về nhà. Cảm ơn, hẹn gặp ngày mai! – Hoa

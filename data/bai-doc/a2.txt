@@ -1,0 +1,53 @@
+@@ My First Week at Work | Tuần làm việc đầu tiên
+Last month I started a new job at an electronics factory. On my first day, I was very nervous. I didn't know anyone, and the building was very big.
+My supervisor, Mr. Long, was very kind. He showed me the production line and explained my tasks. I had to put small parts into a tray and check them with a light.
+In the first few days, I was slow and made some mistakes. But my co-workers helped me a lot. By Friday, I could work as fast as the others. Now I really enjoy my job, and I have made some good friends.
+==
+Tháng trước tôi bắt đầu một công việc mới ở một nhà máy điện tử. Ngày đầu tiên tôi rất hồi hộp. Tôi không quen ai, và toà nhà thì rất lớn.
+Tổ trưởng của tôi, anh Long, rất tốt bụng. Anh ấy dẫn tôi xem chuyền sản xuất và giải thích công việc. Tôi phải đặt các linh kiện nhỏ vào khay và kiểm tra chúng dưới đèn.
+Mấy ngày đầu tôi làm chậm và mắc vài lỗi. Nhưng đồng nghiệp giúp tôi rất nhiều. Đến thứ Sáu tôi đã làm nhanh bằng mọi người. Giờ tôi thật sự thích công việc, và đã có vài người bạn tốt.
+
+@@ The Machine Stopped | Cái máy dừng lại
+Yesterday afternoon, the packing machine on Line 3 suddenly stopped. A red light came on and the screen showed an error message.
+The operator, Hung, pressed the reset button, but nothing happened. So he called the maintenance team. A technician arrived ten minutes later.
+She opened the side door and found a small piece of plastic inside the sensor. She removed it, cleaned the sensor and started the machine again. The line was down for about thirty minutes. After that, everything worked normally.
+==
+Chiều hôm qua, máy đóng gói ở chuyền 3 đột nhiên dừng. Đèn đỏ bật lên và màn hình hiện thông báo lỗi.
+Người vận hành, Hùng, ấn nút reset nhưng không có gì xảy ra. Vì vậy anh gọi đội bảo trì. Mười phút sau một kỹ thuật viên đến.
+Chị ấy mở cửa bên và thấy một mẩu nhựa nhỏ bên trong cảm biến. Chị lấy nó ra, lau cảm biến và chạy lại máy. Chuyền bị dừng khoảng ba mươi phút. Sau đó mọi thứ hoạt động bình thường.
+
+@@ Learning English After Work | Học tiếng Anh sau giờ làm
+Thu works in the quality department. Her company has many customers from other countries, so she wants to improve her English.
+She doesn't have much free time, so she studies for thirty minutes every evening. First, she learns ten new words. Then she reads a short text and tries to understand it without a dictionary.
+At weekends she watches videos with English subtitles. It isn't easy, but she is getting better. Last week she wrote her first email in English to a customer, and the customer understood everything!
+==
+Thu làm ở phòng chất lượng. Công ty cô có nhiều khách hàng nước ngoài nên cô muốn nâng cao tiếng Anh.
+Cô không có nhiều thời gian rảnh nên mỗi tối học ba mươi phút. Đầu tiên cô học mười từ mới. Sau đó cô đọc một đoạn ngắn và cố hiểu mà không dùng từ điển.
+Cuối tuần cô xem video có phụ đề tiếng Anh. Không dễ, nhưng cô đang tiến bộ. Tuần trước cô viết email tiếng Anh đầu tiên cho một khách hàng, và khách hiểu hết!
+
+@@ A Visit from a Customer | Khách hàng đến thăm
+Next Tuesday, three people from a Japanese company are going to visit our factory. They want to see how we make and check their products.
+Our manager asked everyone to clean the work areas and tidy the warehouse. We also need to put new labels on all the shelves.
+The visitors will arrive at 9 a.m. First, they will have a short meeting with our director. After that, they will walk around the production lines. If they ask you a question, answer clearly and politely. If you don't know the answer, ask your supervisor.
+==
+Thứ Ba tới, ba người từ một công ty Nhật sẽ đến thăm nhà máy của chúng ta. Họ muốn xem chúng ta làm và kiểm tra sản phẩm của họ thế nào.
+Quản lý yêu cầu mọi người dọn dẹp khu vực làm việc và sắp xếp kho. Chúng ta cũng cần dán nhãn mới cho tất cả các kệ.
+Khách sẽ đến lúc 9 giờ sáng. Đầu tiên họ họp ngắn với giám đốc. Sau đó họ sẽ đi xem các chuyền sản xuất. Nếu họ hỏi bạn, hãy trả lời rõ ràng và lịch sự. Nếu không biết câu trả lời, hãy hỏi tổ trưởng.
+
+@@ Shopping Online | Mua sắm trên mạng
+Many young workers in my town buy things online. It is quick and often cheaper than the shops in the market.
+Last month I ordered a pair of shoes on my phone. The website said that delivery would take three days, but the shoes arrived after a week. When I opened the box, they were too small.
+I sent a message to the seller. She was very helpful and changed them for a bigger size. Now I always check the size chart carefully before I buy clothes or shoes online.
+==
+Nhiều công nhân trẻ ở thị trấn tôi mua đồ trên mạng. Nhanh và thường rẻ hơn các cửa hàng ngoài chợ.
+Tháng trước tôi đặt một đôi giày trên điện thoại. Trang web nói giao hàng mất ba ngày, nhưng một tuần sau giày mới đến. Khi mở hộp, giày lại quá chật.
+Tôi nhắn tin cho người bán. Chị ấy rất nhiệt tình và đổi cho tôi cỡ lớn hơn. Giờ tôi luôn xem kỹ bảng cỡ trước khi mua quần áo hay giày trên mạng.
+
+@@ Notice: Change of Bus Times | Thông báo: Thay đổi giờ xe buýt
+To all staff: from Monday, 3 March, the company buses will leave at different times.
+The morning bus from the city centre will leave at 6:30 instead of 6:45. The evening bus will leave the factory at 5:45, not 5:30, because the day shift now finishes fifteen minutes later.
+There will also be a new stop near the hospital. If you have any questions, please contact the General Affairs office on extension 205.
+==
+Gửi toàn thể nhân viên: từ thứ Hai, ngày 3 tháng 3, xe buýt công ty sẽ chạy theo giờ mới.
+Xe buổi sáng từ trung tâm thành phố sẽ chạy lúc 6 giờ 30 thay vì 6 giờ 45. Xe buổi tối sẽ rời nhà máy lúc 5 giờ 45 chứ không phải 5 giờ 30, vì ca ngày giờ kết thúc muộn hơn mười lăm phút.
+Sẽ có thêm một điểm dừng mới gần bệnh viện. Nếu có câu hỏi, vui lòng liên hệ phòng Hành chính – Tổng vụ, số máy lẻ 205.

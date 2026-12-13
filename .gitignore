@@ -1,0 +1,11 @@
+# Dữ liệu nguồn tải về (python -I build/fetch_sources.py)
+_src/
+# Bản build HTML (sinh lại bằng build/build.py)
+dist/
+# File sinh ra khi build (vocab.json, nhật ký đổi nghĩa…)
+data/_gen/
+# Linh tinh
+__pycache__/
+*.pyc
+*.bak*
+.claude/

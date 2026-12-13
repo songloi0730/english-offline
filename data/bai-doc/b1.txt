@@ -1,0 +1,59 @@
+@@ Why We Use 5S | Vì sao chúng ta áp dụng 5S
+Many factories around the world use a system called 5S to keep the workplace organised. The name comes from five Japanese words, which are usually translated as Sort, Set in order, Shine, Standardise and Sustain.
+First, workers remove everything that is not needed from their area. Then they give every tool a fixed place, so that anyone can find it quickly. After that, they clean the area and the machines regularly, because dirt often hides small problems such as oil leaks or loose screws.
+The last two steps are the most difficult. A team has to agree on clear rules and check them every day. Otherwise, after a few weeks, the area becomes messy again. Companies that follow 5S seriously usually find that they waste less time, have fewer accidents and produce better quality.
+==
+Nhiều nhà máy trên thế giới dùng một hệ thống gọi là 5S để giữ nơi làm việc ngăn nắp. Tên gọi xuất phát từ năm từ tiếng Nhật, thường được dịch là Sàng lọc, Sắp xếp, Sạch sẽ, Săn sóc (tiêu chuẩn hoá) và Sẵn sàng (duy trì).
+Đầu tiên công nhân bỏ đi mọi thứ không cần trong khu vực của mình. Sau đó họ đặt cho mỗi dụng cụ một chỗ cố định để ai cũng tìm được nhanh. Tiếp theo họ vệ sinh khu vực và máy móc thường xuyên, vì bụi bẩn hay che giấu những vấn đề nhỏ như rò dầu hay vít lỏng.
+Hai bước cuối là khó nhất. Cả nhóm phải thống nhất các quy định rõ ràng và kiểm tra hằng ngày. Nếu không, sau vài tuần khu vực lại bừa bộn. Những công ty áp dụng 5S nghiêm túc thường thấy ít lãng phí thời gian hơn, ít tai nạn hơn và chất lượng tốt hơn.
+
+@@ Email: Delayed Shipment | Email: Lô hàng bị chậm
+Dear Ms. Park,
+Thank you for your order of 5,000 plastic housings (order number PO-2231). Unfortunately, I have to inform you that the shipment will be delayed by about four days.
+Last week one of our injection moulding machines broke down, and the replacement part only arrived yesterday. The machine has now been repaired and production has restarted. We expect to ship the goods on 18 April instead of 14 April.
+We are very sorry for any inconvenience this may cause. If the new date is a problem for you, we can send the first 2,000 units by air at our own cost. Please let me know which option you prefer.
+Best regards,
+Nguyen Van An, Sales Department
+==
+Kính gửi chị Park,
+Cảm ơn chị đã đặt 5.000 vỏ nhựa (đơn hàng số PO-2231). Rất tiếc, tôi phải báo rằng lô hàng sẽ bị chậm khoảng bốn ngày.
+Tuần trước một máy ép phun của chúng tôi bị hỏng, và linh kiện thay thế đến hôm qua mới về. Máy giờ đã được sửa và sản xuất đã chạy lại. Chúng tôi dự kiến giao hàng ngày 18 tháng 4 thay vì 14 tháng 4.
+Chúng tôi rất xin lỗi vì sự bất tiện này. Nếu ngày mới gây khó khăn cho chị, chúng tôi có thể gửi trước 2.000 sản phẩm bằng đường hàng không và tự chịu chi phí. Xin cho tôi biết chị chọn phương án nào.
+Trân trọng,
+Nguyễn Văn An, Phòng Kinh doanh
+
+@@ Robots on the Line | Robot trên chuyền
+Ten years ago, almost every job in our factory was done by hand. Today, robots do many of the heavy and repetitive tasks, such as lifting boxes, tightening screws and applying glue.
+Some workers were worried that the robots would take their jobs. In fact, most of them moved to new positions. Some learned to operate and program the robots, while others joined the quality team. The company paid for their training.
+Robots are fast and accurate, but they are not perfect. They cannot easily notice an unusual problem, and they need regular maintenance. That is why people are still important. A good operator can hear a strange sound or see a small change long before a machine reports an error.
+==
+Mười năm trước, hầu như mọi công việc trong nhà máy chúng tôi đều làm bằng tay. Ngày nay robot làm nhiều việc nặng và lặp đi lặp lại, như nâng thùng, siết vít và tra keo.
+Một số công nhân lo robot sẽ lấy mất việc của họ. Thực tế, hầu hết họ chuyển sang vị trí mới. Một số học vận hành và lập trình robot, số khác vào nhóm chất lượng. Công ty trả tiền đào tạo cho họ.
+Robot nhanh và chính xác nhưng không hoàn hảo. Chúng khó nhận ra một vấn đề bất thường, và cần bảo trì định kỳ. Vì thế con người vẫn quan trọng. Một người vận hành giỏi có thể nghe thấy tiếng lạ hay thấy một thay đổi nhỏ từ lâu trước khi máy báo lỗi.
+
+@@ Announcement: Health Check | Thông báo: Khám sức khoẻ
+The annual health check for all employees will take place from 10 to 14 June in the training room on the second floor of Building B.
+Each department has been given a time slot. Please check the schedule on the notice board and come at your assigned time. The check takes about forty minutes and includes a blood test, an eye test and a short meeting with a doctor.
+Do not eat anything for eight hours before your appointment, but you may drink water. Employees on the night shift can come on Saturday, 15 June, between 8 and 11 a.m. If you cannot attend, inform the Human Resources department by 7 June.
+==
+Đợt khám sức khoẻ hằng năm cho toàn bộ nhân viên sẽ diễn ra từ ngày 10 đến 14 tháng 6 tại phòng đào tạo tầng hai toà nhà B.
+Mỗi bộ phận đã được xếp một khung giờ. Vui lòng xem lịch trên bảng tin và đến đúng giờ được phân. Buổi khám mất khoảng bốn mươi phút, gồm xét nghiệm máu, đo mắt và gặp bác sĩ ngắn.
+Không ăn gì trong tám tiếng trước giờ hẹn, nhưng có thể uống nước. Nhân viên ca đêm có thể đến vào thứ Bảy, 15 tháng 6, từ 8 đến 11 giờ sáng. Nếu không tham gia được, hãy báo phòng Nhân sự trước ngày 7 tháng 6.
+
+@@ A Small Idea, a Big Saving | Ý tưởng nhỏ, tiết kiệm lớn
+Every month our company runs an improvement competition. Any employee can suggest an idea to make the work safer, faster or cheaper.
+Last spring, an operator named Phuong noticed that a lot of glue was wasted every time the line changed to a new model. The glue left in the tube became dry and had to be thrown away. She suggested using smaller tubes for short orders.
+The engineers tested her idea for two weeks. The result was surprising: the factory saved more than 300 kilograms of glue a year. Phuong won first prize, and her idea is now used on all six lines. As our director said, the people who do the job every day often see the best solutions.
+==
+Mỗi tháng công ty chúng tôi tổ chức một cuộc thi cải tiến. Bất kỳ nhân viên nào cũng có thể đề xuất ý tưởng để công việc an toàn hơn, nhanh hơn hoặc rẻ hơn.
+Mùa xuân năm ngoái, một công nhân vận hành tên Phương nhận thấy rất nhiều keo bị lãng phí mỗi lần chuyền đổi sang mã hàng mới. Keo còn lại trong ống bị khô và phải bỏ đi. Chị đề xuất dùng ống nhỏ hơn cho các đơn ngắn.
+Các kỹ sư thử ý tưởng của chị trong hai tuần. Kết quả thật bất ngờ: nhà máy tiết kiệm hơn 300 kg keo mỗi năm. Phương đoạt giải nhất, và ý tưởng của chị nay được dùng trên cả sáu chuyền. Như giám đốc nói, chính những người làm việc hằng ngày thường thấy giải pháp tốt nhất.
+
+@@ How to Write a Good Handover Report | Cách viết báo cáo giao ca tốt
+A handover report is a short note that tells the next shift what happened during your shift. A good report saves time and prevents mistakes.
+First, write the facts: the number of units produced, the yield, and any stops longer than five minutes. For each stop, give the time, the reason and what you did. Second, write what the next shift needs to watch, for example a machine that was repaired or material that is running low.
+Keep your sentences short and clear. Avoid words like "maybe" or "some problems" – be specific. Finally, talk to the next team leader for a minute. Even the best report cannot answer every question.
+==
+Báo cáo giao ca là một ghi chú ngắn cho ca sau biết những gì đã xảy ra trong ca của bạn. Một báo cáo tốt tiết kiệm thời gian và tránh sai sót.
+Đầu tiên, ghi sự kiện: số sản phẩm làm được, tỷ lệ đạt, và mọi lần dừng lâu hơn năm phút. Với mỗi lần dừng, ghi thời gian, lý do và việc bạn đã làm. Thứ hai, ghi những gì ca sau cần để ý, ví dụ một máy vừa sửa hay vật liệu sắp hết.
+Viết câu ngắn và rõ ràng. Tránh những từ như "có lẽ" hay "vài vấn đề" – hãy cụ thể. Cuối cùng, nói chuyện với tổ trưởng ca sau một phút. Ngay cả báo cáo tốt nhất cũng không trả lời được mọi câu hỏi.

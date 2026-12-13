@@ -1,0 +1,285 @@
+# Từ dễ nhầm (tab "Lỗi hay mắc" → "Từ dễ nhầm").
+# Cú pháp:
+#   ## Nhóm
+#   @ cặp từ                      (mở một cặp)
+#   dòng thường = phần phân biệt  (viết được **in đậm**, nhiều dòng)
+#   > câu có {đúng|sai|sai…} | dịch   (câu luyện: phương án ĐẦU TIÊN trong {} là đáp án đúng, chỉ MỘT phương án đúng)
+
+## Động từ dễ nhầm
+@ affect / effect
+**affect** (động từ): ảnh hưởng đến. **effect** (danh từ): tác động, hiệu quả.
+Mẹo: **A**ffect = **A**ction (hành động, động từ); **E**ffect = **E**nd result (kết quả, danh từ).
+> Dust can {affect|effect} the sensor reading. | Bụi có thể ảnh hưởng đến giá trị đo của cảm biến.
+> The new setting had no {effect|affect} on the cycle time. | Thông số mới không có tác động gì đến thời gian chu kỳ.
+> High humidity {affects|effects} the glue. | Độ ẩm cao ảnh hưởng đến keo.
+
+@ rise / raise
+**rise** (rose – risen): tự tăng, tự đi lên – **không có tân ngữ**. **raise** (raised – raised): nâng cái gì lên, đưa ra – **có tân ngữ**.
+> The temperature {rose|raised} to 80 degrees. | Nhiệt độ tăng lên 80 độ.
+> Please {raise|rise} your hand if you have a question. | Ai có câu hỏi thì giơ tay.
+> The cylinder {raises|rises} the tray to the top position. | Xi lanh nâng khay lên vị trí trên.
+
+@ lend / borrow
+**lend** = cho mượn (đồ đi khỏi tay mình): lend sb sth. **borrow** = mượn (đồ về tay mình): borrow sth from sb.
+> Can I {borrow|lend} your multimeter? | Tôi mượn đồng hồ vạn năng của anh được không?
+> Can you {lend|borrow} me your multimeter? | Anh cho tôi mượn đồng hồ vạn năng được không?
+> I {borrowed|lent} a torque wrench from the maintenance team. | Tôi mượn cờ lê lực của tổ bảo trì.
+
+@ say / tell
+**tell + người nghe**: tell me, tell him. **say + lời nói**, không đi thẳng với người: say something, say (that)…, say to me.
+> He {told|said} me the machine was ready. | Anh ấy bảo tôi là máy đã sẵn sàng.
+> He {said|told} that the machine was ready. | Anh ấy nói rằng máy đã sẵn sàng.
+> Could you {tell|say} me your employee ID? | Anh cho tôi biết mã nhân viên được không?
+
+@ hear / listen
+**hear**: nghe thấy (âm thanh tự lọt vào tai). **listen (to)**: chủ động lắng nghe.
+> Did you {hear|listen} that strange noise? | Anh có nghe thấy tiếng lạ đó không?
+> Please {listen|hear} carefully to the safety briefing. | Hãy lắng nghe kỹ phần phổ biến an toàn.
+> I can't {hear|listen} you – the machine is too loud. | Tôi không nghe thấy anh nói – máy ồn quá.
+
+@ see / look / watch
+**see**: nhìn thấy (tự nhiên). **look (at)**: chủ động nhìn vào. **watch**: theo dõi cái đang chuyển động, đang diễn ra.
+> {Look|See|Watch} at this crack on the frame. | Nhìn vết nứt trên khung này đi.
+> Did you {see|look} the email from the customer? | Anh thấy email của khách chưa?
+> Please {watch|look} the robot for a few cycles and tell me if it stops. | Theo dõi robot vài chu kỳ, nếu nó dừng thì báo tôi.
+
+@ bring / take
+**bring**: mang đến chỗ người nói / người nghe đang ở. **take**: mang đi chỗ khác.
+> Please {bring|take} the drawing to my desk. | Mang bản vẽ đến bàn tôi nhé.
+> {Take|Bring} these bad parts to the scrap area. | Đem mấy chi tiết hỏng này ra khu phế phẩm.
+
+@ remind / remember
+**remember**: (tự mình) nhớ. **remind sb**: nhắc ai.
+> Please {remind|remember} me to call the supplier. | Nhắc tôi gọi nhà cung cấp nhé.
+> I can't {remember|remind} the password. | Tôi không nhớ mật khẩu.
+
+@ win / beat
+**win** + cuộc thi, giải, trận đấu: win the game, win a prize. **beat** + đối thủ: beat team B.
+> Our team {won|beat} the football match. | Đội chúng tôi thắng trận bóng.
+> Our team {beat|won} the night shift team 3–1. | Đội chúng tôi thắng đội ca đêm 3–1.
+
+@ prevent / protect
+**prevent** sth (from happening): ngăn không cho xảy ra. **protect** sb / sth (from): bảo vệ khỏi.
+> Gloves {protect|prevent} your hands from sharp edges. | Găng tay bảo vệ tay khỏi cạnh sắc.
+> The light curtain helps {prevent|protect} accidents. | Màn chắn sáng giúp ngăn ngừa tai nạn.
+
+@ check / control
+**check**: kiểm tra (xem có đúng, có đủ không). **control**: điều khiển (làm cho chạy theo ý muốn). Chữ "kiểm soát" trong tiếng Việt hay bị dịch nhầm thành control.
+> Please {check|control} the screws before you start the machine. | Kiểm tra ốc vít trước khi chạy máy.
+> The PLC {controls|checks} the conveyor speed. | PLC điều khiển tốc độ băng tải.
+
+@ ensure / insure
+**ensure**: bảo đảm (làm cho chắc chắn điều gì xảy ra). **insure**: mua bảo hiểm.
+> Please {ensure|insure} that the power is off. | Hãy bảo đảm đã ngắt điện.
+> The company {insures|ensures} all its trucks. | Công ty mua bảo hiểm cho tất cả xe tải.
+
+@ steal / rob
+**steal** + đồ vật (bị lấy): steal a phone. **rob** + người / nơi (bị cướp): rob a bank, rob sb of sth.
+> Someone {stole|robbed} my phone in the parking lot. | Có người lấy trộm điện thoại của tôi ở bãi xe.
+> Two men {robbed|stole} the shop last night. | Tối qua hai người đàn ông cướp cửa hàng.
+
+## Hai chữ hay một chữ (máy & phần mềm)
+@ set up / setup
+**Động từ viết hai chữ**: set up the machine. **Danh từ / tính từ viết liền**: the setup, setup time. Cùng quy tắc: log in / login, back up / backup, shut down / shutdown, start up / startup.
+> It takes two hours to {set up|setup} the new line. | Mất hai giờ để lắp đặt chuyền mới.
+> The {setup|set up} time is too long. | Thời gian cài đặt quá lâu.
+
+@ log in / login
+Động từ: **log in** (đăng nhập). Danh từ / tính từ: **login** (login name, login page).
+> Please {log in|login} with your employee ID. | Vui lòng đăng nhập bằng mã nhân viên.
+> Enter your {login|log in} name and password. | Nhập tên đăng nhập và mật khẩu.
+
+@ back up / backup
+Động từ: **back up** (sao lưu). Danh từ: **a backup** (bản sao lưu).
+> {Back up|Backup} the PLC program before you change it. | Sao lưu chương trình PLC trước khi sửa.
+> We keep a {backup|back up} on the USB drive. | Chúng tôi giữ một bản sao lưu trong USB.
+
+@ shut down / shutdown
+Động từ: **shut down** (tắt máy). Danh từ: **a shutdown** (đợt tắt máy, dừng máy).
+> Please {shut down|shutdown} the PC before you leave. | Tắt máy tính trước khi về nhé.
+> The yearly {shutdown|shut down} starts on 28 December. | Đợt dừng máy hằng năm bắt đầu ngày 28 tháng 12.
+
+## Tính từ & trạng từ
+@ economic / economical
+**economic**: thuộc về kinh tế. **economical**: tiết kiệm, ít tốn.
+> This small compressor is more {economical|economic} to run. | Máy nén nhỏ này chạy tiết kiệm hơn.
+> The {economic|economical} situation is difficult this year. | Năm nay tình hình kinh tế khó khăn.
+
+@ sensitive / sensible
+**sensitive**: nhạy (cảm biến nhạy, người dễ tổn thương). **sensible**: hợp lý, khôn ngoan.
+> This sensor is very {sensitive|sensible} to dust. | Cảm biến này rất nhạy với bụi.
+> Stopping the line was a {sensible|sensitive} decision. | Dừng chuyền là một quyết định hợp lý.
+
+@ effective / efficient
+**effective**: có tác dụng, đạt được kết quả. **efficient**: hiệu suất cao (ít tốn thời gian, năng lượng, vật tư).
+> This motor is energy-{efficient|effective}. | Động cơ này tiết kiệm điện.
+> Is this cleaner {effective|efficient} against oil stains? | Chất tẩy này có tác dụng với vết dầu không?
+
+@ hard / hardly
+**hard**: chăm chỉ, vất vả (work hard). **hardly**: hầu như không.
+> He works very {hard|hardly}. | Anh ấy làm việc rất chăm chỉ.
+> I can {hardly|hard} hear you. | Tôi gần như không nghe thấy anh.
+
+@ late / lately
+**late**: muộn. **lately**: dạo gần đây.
+> The truck arrived {late|lately} again. | Xe tải lại đến muộn.
+> Have you seen the new manager {lately|late}? | Dạo này anh có gặp quản lý mới không?
+
+@ near / nearly
+**near**: gần (về khoảng cách). **nearly**: gần như, suýt.
+> The job is {nearly|near} finished. | Việc gần xong rồi.
+> Is there a pharmacy {near|nearly} the factory? | Gần nhà máy có nhà thuốc không?
+
+@ high / highly
+**high**: cao (đo được: áp suất, nhiệt độ, độ cao). **highly**: rất, ở mức cao (đứng trước tính từ / phân từ: highly recommended).
+> This tool is {highly|high} recommended. | Dụng cụ này rất được khuyên dùng.
+> The pressure is too {high|highly}. | Áp suất quá cao.
+
+@ every day / everyday
+**every day** (hai chữ): mỗi ngày – đứng cuối hoặc đầu câu. **everyday** (một chữ): thường ngày – tính từ đứng trước danh từ.
+> We clean the nozzle {every day|everyday}. | Chúng tôi vệ sinh đầu phun mỗi ngày.
+> These are {everyday|every day} problems on the line. | Đây là những vấn đề thường ngày trên chuyền.
+
+## Lượng từ & từ nối
+@ few / a few
+**a few** + danh từ đếm được: một vài (đủ dùng – ý tích cực). **few**: rất ít (gần như không – ý tiêu cực).
+> We still have {a few|few} spare sensors, so don't worry. | Mình vẫn còn vài cảm biến dự phòng, đừng lo.
+> {Few|A few} people understand this old program, so it is hard to change. | Rất ít người hiểu chương trình cũ này nên khó sửa.
+
+@ little / a little
+Giống few / a few nhưng đi với danh từ **không đếm được**: **a little** = một ít (đủ); **little** = rất ít (không đủ).
+> There is {a little|little} oil left – enough for today. | Còn một ít dầu – đủ cho hôm nay.
+> There is {little|a little} time left, so we must hurry. | Còn rất ít thời gian, phải nhanh lên.
+
+@ fewer / less
+**fewer** + danh từ đếm được số nhiều (fewer defects). **less** + danh từ không đếm được (less time, less oil).
+> This month we had {fewer|less} defects. | Tháng này ít lỗi hơn.
+> The new pump uses {less|fewer} energy. | Bơm mới tốn ít năng lượng hơn.
+
+@ between / among
+**between**: giữa hai (hoặc vài) thứ được kể rõ ra. **among**: ở giữa, trong số một nhóm chung chung.
+> The sensor is {between|among} the two cylinders. | Cảm biến nằm giữa hai xi lanh.
+> The new rule is popular {among|between} the operators. | Quy định mới được người vận hành ưa thích.
+
+@ during / while
+**during + danh từ** (during the meeting). **while + mệnh đề S + V** (while the machine is running).
+> Do not open the door {during|while} operation. | Không mở cửa trong khi vận hành.
+> Do not open the door {while|during} the machine is running. | Không mở cửa khi máy đang chạy.
+
+@ already / yet / still
+**already**: đã … rồi. **yet**: (chưa) … – dùng trong câu phủ định, câu hỏi, đứng cuối câu. **still**: vẫn còn.
+> The parts have {already|yet} arrived. | Hàng đã về rồi.
+> The technician hasn't arrived {yet|still}. | Kỹ thuật viên vẫn chưa đến.
+> The alarm is {still|yet} on after the reset. | Báo động vẫn còn sau khi reset.
+
+@ ago / before
+**ago**: cách đây (tính từ bây giờ), đi với quá khứ đơn. **before**: trước một mốc khác (hoặc "trước đây" nói chung).
+> The machine stopped ten minutes {ago|before}. | Máy dừng cách đây mười phút.
+> I had checked the oil two days {before|ago} the breakdown. | Tôi đã kiểm tra dầu hai ngày trước khi máy hỏng.
+
+@ so / such
+**so + tính từ / trạng từ** (so fast). **such (a / an) + (tính từ) + danh từ** (such a fast machine).
+> This robot is {so|such} fast. | Con robot này nhanh quá.
+> It is {such|so} a fast robot. | Đó là một con robot rất nhanh.
+
+@ very / too
+**very**: rất (bình thường). **too**: quá (đến mức không được, có vấn đề).
+> This box is {too|very} heavy for one person to lift. | Hộp này nặng quá, một người không nhấc nổi.
+> The new line is {very|too} good – we are happy with it. | Chuyền mới rất tốt – chúng tôi hài lòng.
+
+@ most / almost
+**most + danh từ**: hầu hết (most workers). **almost**: gần như – đứng trước all / every / tính từ / động từ (almost all workers, almost finished). Không nói "almost workers".
+> {Most|Almost} operators know this rule. | Hầu hết người vận hành biết quy định này.
+> The order is {almost|most} finished. | Đơn hàng gần xong.
+
+@ another / other
+**another + danh từ số ít** (another screwdriver). **other + danh từ số nhiều** (other operators), hoặc the other + số ít.
+> Do you have {another|other} screwdriver? | Anh có cái tua vít khác không?
+> {Other|Another} operators had the same problem. | Những người vận hành khác cũng gặp vấn đề này.
+
+@ as / like
+**as**: với vai trò là (work as a technician). **like**: giống như.
+> He works {as|like} a maintenance technician. | Anh ấy làm kỹ thuật viên bảo trì.
+> That noise sounds {like|as} a bearing problem. | Tiếng đó nghe như là hỏng vòng bi.
+
+## Viết gần giống nhau
+@ lose / loose
+**lose** /luːz/ (động từ): mất, làm mất. **loose** /luːs/ (tính từ): lỏng.
+> Don't {lose|loose} the key. | Đừng làm mất chìa khoá.
+> This screw is {loose|lose}. Please tighten it. | Con vít này lỏng. Siết lại nhé.
+
+@ quiet / quite
+**quiet** (hai âm tiết /ˈkwaɪət/): yên tĩnh, êm. **quite** (/kwaɪt/): khá.
+> The new fan is very {quiet|quite}. | Quạt mới chạy rất êm.
+> The result is {quite|quiet} good. | Kết quả khá tốt.
+
+@ than / then
+**than**: hơn (so sánh). **then**: sau đó, khi đó.
+> Line 1 is faster {than|then} line 2. | Chuyền 1 nhanh hơn chuyền 2.
+> Turn off the power, {then|than} open the cover. | Ngắt điện rồi mới mở nắp.
+
+@ its / it's
+**it's** = it is / it has. **its** = của nó (sở hữu, không có dấu ').
+> The robot has lost {its|it's} home position. | Robot bị mất vị trí gốc của nó.
+> {It's|Its} time to change the filter. | Đến lúc thay lọc rồi.
+
+@ their / there / they're
+**their**: của họ. **there**: ở đó, there is / are. **they're** = they are.
+> The operators left {their|there|they're} gloves on the table. | Người vận hành để quên găng tay trên bàn.
+> {There|Their|They're} is a leak under the pump. | Có chỗ rò dưới bơm.
+> {They're|Their|There} waiting for the parts. | Họ đang chờ hàng.
+
+@ your / you're
+**your**: của bạn. **you're** = you are.
+> Please write {your|you're} name here. | Vui lòng viết tên anh vào đây.
+> {You're|Your} late again. | Anh lại đến muộn.
+
+@ whose / who's
+**whose**: của ai. **who's** = who is / who has.
+> {Whose|Who's} toolbox is this? | Hộp đồ nghề này của ai?
+> {Who's|Whose} on the night shift today? | Hôm nay ai trực ca đêm?
+
+@ advice / advise
+**advice** (danh từ, đọc /s/): lời khuyên. **advise** (động từ, đọc /z/): khuyên.
+> Can you give me some {advice|advise}? | Anh cho tôi vài lời khuyên được không?
+> I {advise|advice} you to wear safety glasses. | Tôi khuyên anh đeo kính bảo hộ.
+
+@ accept / except
+**accept**: chấp nhận. **except**: ngoại trừ.
+> The customer will not {accept|except} these scratches. | Khách sẽ không chấp nhận những vết xước này.
+> All lines are running {except|accept} line 3. | Tất cả các chuyền đều chạy, trừ chuyền 3.
+
+@ loss / lost
+**loss** (danh từ): sự mất, khoản lỗ. **lost**: quá khứ của lose, hoặc tính từ "bị mất, bị lạc".
+> The power {loss|lost} stopped the whole line. | Mất điện làm dừng cả chuyền.
+> I {lost|loss} my badge yesterday. | Hôm qua tôi làm mất thẻ.
+
+@ personal / personnel
+**personal** /ˈpɜːsənl/: cá nhân, riêng tư. **personnel** /ˌpɜːsəˈnel/: nhân sự, toàn bộ nhân viên.
+> Only authorized {personnel|personal} may enter this area. | Chỉ nhân sự được phép mới được vào khu vực này.
+> Do not use the company PC for {personal|personnel} things. | Không dùng máy tính công ty cho việc riêng.
+
+@ principle / principal
+**principle**: nguyên lý, nguyên tắc. **principal**: chính, chủ yếu (tính từ); hiệu trưởng (danh từ).
+> This sensor works on the {principle|principal} of light reflection. | Cảm biến này hoạt động theo nguyên lý phản xạ ánh sáng.
+> Cost is the {principal|principle} reason for the change. | Chi phí là lý do chính của việc thay đổi.
+
+@ stationary / stationery
+**stationary**: đứng yên. **stationery**: văn phòng phẩm. Mẹo: station**e**ry – **e**nvelope (phong bì).
+> The conveyor must be {stationary|stationery} during cleaning. | Băng tải phải đứng yên khi vệ sinh.
+> Please order more {stationery|stationary}: pens and paper. | Đặt thêm văn phòng phẩm: bút và giấy.
+
+@ device / devise
+**device** (danh từ, đọc /s/): thiết bị. **devise** (động từ, đọc /z/): nghĩ ra, đặt ra (kế hoạch, phương pháp).
+> Connect the {device|devise} to the USB port. | Cắm thiết bị vào cổng USB.
+> We need to {devise|device} a better test method. | Cần nghĩ ra cách kiểm tra tốt hơn.
+
+@ weather / whether
+**weather**: thời tiết. **whether**: liệu … hay không.
+> Please check {whether|weather} the valve is open. | Kiểm tra xem van đã mở chưa.
+> The {weather|whether} is very hot today. | Hôm nay trời rất nóng.
+
+@ price / prize
+**price**: giá tiền. **prize**: giải thưởng.
+> The {price|prize} of steel went up. | Giá thép tăng.
+> She won first {prize|price} in the safety quiz. | Cô ấy đạt giải nhất cuộc thi an toàn.

@@ -1,0 +1,88 @@
+nhom	en	vi
+Chào hỏi & giới thiệu	Good morning. I'm Minh, the operator on Line 2.	Chào buổi sáng. Tôi là Minh, công nhân vận hành chuyền 2.
+Chào hỏi & giới thiệu	Nice to meet you. Which department are you from?	Rất vui được gặp anh/chị. Anh/chị ở bộ phận nào?
+Chào hỏi & giới thiệu	This is our new engineer. He'll support the assembly line.	Đây là kỹ sư mới của chúng ta. Anh ấy sẽ hỗ trợ chuyền lắp ráp.
+Chào hỏi & giới thiệu	I've worked here for three years, mainly in quality control.	Tôi làm ở đây ba năm, chủ yếu ở bộ phận kiểm soát chất lượng.
+Chào hỏi & giới thiệu	Let me show you around the factory.	Để tôi dẫn anh/chị đi tham quan nhà máy.
+Hỏi & nhờ giúp	Could you help me with this, please?	Anh/chị giúp tôi việc này được không?
+Hỏi & nhờ giúp	Sorry, could you say that again more slowly?	Xin lỗi, anh/chị nói lại chậm hơn được không?
+Hỏi & nhờ giúp	What does this alarm mean?	Báo động này nghĩa là gì?
+Hỏi & nhờ giúp	How do I reset the machine after an error?	Làm sao để reset máy sau khi báo lỗi?
+Hỏi & nhờ giúp	Where can I find the spare parts?	Tôi có thể tìm linh kiện dự phòng ở đâu?
+Hỏi & nhờ giúp	Who is in charge of this station today?	Hôm nay ai phụ trách trạm này?
+Hỏi & nhờ giúp	Can you show me how to change the setting?	Anh/chị chỉ tôi cách đổi thông số được không?
+Hỏi & nhờ giúp	I'm not sure. Let me ask my supervisor.	Tôi không chắc. Để tôi hỏi tổ trưởng.
+Báo lỗi & sự cố	The machine has stopped. There's an error on the screen.	Máy đã dừng. Trên màn hình có báo lỗi.
+Báo lỗi & sự cố	The sensor isn't detecting the part.	Cảm biến không nhận được linh kiện.
+Báo lỗi & sự cố	The conveyor is jammed.	Băng tải bị kẹt.
+Báo lỗi & sự cố	There's a strange noise coming from the motor.	Có tiếng lạ phát ra từ động cơ.
+Báo lỗi & sự cố	The air pressure is too low.	Áp suất khí quá thấp.
+Báo lỗi & sự cố	The screw isn't tightened properly.	Con vít chưa được siết đúng.
+Báo lỗi & sự cố	The camera can't recognize the label.	Camera không nhận được nhãn.
+Báo lỗi & sự cố	The robot stopped in the middle of the cycle.	Robot dừng giữa chu trình.
+Báo lỗi & sự cố	It happens about once every hour.	Cứ khoảng một tiếng lại bị một lần.
+Báo lỗi & sự cố	I've already tried restarting it, but the problem is still there.	Tôi đã thử khởi động lại nhưng lỗi vẫn còn.
+Báo lỗi & sự cố	The error started after we changed the model.	Lỗi bắt đầu sau khi chúng tôi đổi mã hàng.
+Báo lỗi & sự cố	We need a technician at Station 4, please.	Cần kỹ thuật viên ở trạm 4.
+Chất lượng	This part is defective. The surface is scratched.	Linh kiện này bị lỗi. Bề mặt bị trầy.
+Chất lượng	Please put the NG parts in the red box.	Vui lòng để hàng NG vào thùng đỏ.
+Chất lượng	The dimension is out of tolerance.	Kích thước nằm ngoài dung sai.
+Chất lượng	We found five defects in this batch.	Chúng tôi phát hiện năm lỗi trong lô này.
+Chất lượng	The yield today is 97 percent.	Tỷ lệ đạt hôm nay là 97 phần trăm.
+Chất lượng	Please hold this lot until QC checks it.	Vui lòng giữ lô này lại cho đến khi QC kiểm tra.
+Chất lượng	Let's find the root cause before we restart production.	Hãy tìm nguyên nhân gốc trước khi chạy lại sản xuất.
+Chất lượng	The first article inspection passed.	Kiểm tra sản phẩm đầu tiên đã đạt.
+An toàn	Stop! Press the emergency stop button.	Dừng lại! Ấn nút dừng khẩn cấp.
+An toàn	Don't put your hand inside the safety area while the machine is running.	Không đưa tay vào khu vực an toàn khi máy đang chạy.
+An toàn	Please wear safety glasses in this area.	Vui lòng đeo kính bảo hộ ở khu vực này.
+An toàn	Lock out the power before you open the cabinet.	Khoá nguồn trước khi mở tủ điện.
+An toàn	The floor is wet. Be careful.	Sàn ướt. Cẩn thận.
+An toàn	Someone is injured. Call the first-aid team.	Có người bị thương. Gọi đội sơ cứu.
+An toàn	Keep the fire exit clear.	Giữ lối thoát hiểm thông thoáng.
+An toàn	The safety door is open, so the machine won't start.	Cửa an toàn đang mở nên máy sẽ không chạy.
+Giao ca	Here is the handover report for the night shift.	Đây là báo cáo giao ca cho ca đêm.
+Giao ca	We produced 1,200 units this shift.	Ca này chúng tôi sản xuất được 1.200 sản phẩm.
+Giao ca	Line 1 was down for 40 minutes because of a sensor problem.	Chuyền 1 dừng 40 phút do lỗi cảm biến.
+Giao ca	The issue has been fixed, but please keep an eye on it.	Lỗi đã được sửa, nhưng vui lòng để ý theo dõi.
+Giao ca	We are running low on labels. Please order more.	Sắp hết nhãn. Vui lòng đặt thêm.
+Giao ca	The next model change is at 10 p.m.	Lần đổi mã hàng tiếp theo lúc 10 giờ tối.
+Giao ca	Everything is running normally.	Mọi thứ đang chạy bình thường.
+Bảo trì	The machine is under maintenance until 3 p.m.	Máy đang bảo trì đến 3 giờ chiều.
+Bảo trì	We replaced the worn belt and adjusted the tension.	Chúng tôi đã thay dây đai bị mòn và chỉnh lại độ căng.
+Bảo trì	Please lubricate the guide rail every week.	Vui lòng tra dầu ray dẫn hướng mỗi tuần.
+Bảo trì	The filter needs to be cleaned.	Cần vệ sinh bộ lọc.
+Bảo trì	How long will the repair take?	Sửa mất bao lâu?
+Bảo trì	We are waiting for the spare part from the supplier.	Chúng tôi đang chờ linh kiện từ nhà cung cấp.
+Bảo trì	I calibrated the camera, and the result is OK now.	Tôi đã hiệu chỉnh camera và giờ kết quả đã OK.
+Kế hoạch & tiến độ	What's the production target for today?	Mục tiêu sản xuất hôm nay là bao nhiêu?
+Kế hoạch & tiến độ	We are behind schedule by about two hours.	Chúng ta đang chậm tiến độ khoảng hai tiếng.
+Kế hoạch & tiến độ	Can we finish this order by Friday?	Chúng ta có xong đơn này trước thứ Sáu không?
+Kế hoạch & tiến độ	The shipment has been postponed until next week.	Lô hàng bị hoãn sang tuần sau.
+Kế hoạch & tiến độ	We need to work overtime on Saturday.	Chúng ta cần tăng ca thứ Bảy.
+Kế hoạch & tiến độ	The material arrived late, so the plan has changed.	Vật liệu về muộn nên kế hoạch đã thay đổi.
+Họp & thảo luận	Let's start the meeting. First, the output report.	Bắt đầu họp nhé. Đầu tiên là báo cáo sản lượng.
+Họp & thảo luận	I agree with you. / I'm afraid I don't agree.	Tôi đồng ý với anh/chị. / E là tôi không đồng ý.
+Họp & thảo luận	Could you give me an example?	Anh/chị cho ví dụ được không?
+Họp & thảo luận	What do you suggest we do?	Anh/chị đề xuất chúng ta làm gì?
+Họp & thảo luận	Let's try it on one machine first and see the result.	Thử trên một máy trước rồi xem kết quả.
+Họp & thảo luận	To sum up, we will change the supplier next month.	Tóm lại, tháng sau chúng ta sẽ đổi nhà cung cấp.
+Họp & thảo luận	Who will follow up on this?	Ai sẽ theo dõi việc này?
+Email & tin nhắn	Thank you for your quick reply.	Cảm ơn anh/chị đã trả lời nhanh.
+Email & tin nhắn	Please find the report attached.	Báo cáo được đính kèm.
+Email & tin nhắn	I'm writing to confirm the delivery date.	Tôi viết thư để xác nhận ngày giao hàng.
+Email & tin nhắn	Could you send me the updated drawing?	Anh/chị gửi tôi bản vẽ cập nhật được không?
+Email & tin nhắn	Sorry for the late reply.	Xin lỗi vì trả lời muộn.
+Email & tin nhắn	Please let me know if you have any questions.	Có câu hỏi gì xin cứ cho tôi biết.
+Email & tin nhắn	I look forward to hearing from you.	Mong sớm nhận được phản hồi của anh/chị.
+Email & tin nhắn	As discussed in the meeting, we will test the new samples on Monday.	Như đã bàn trong cuộc họp, thứ Hai chúng ta sẽ thử mẫu mới.
+Điện thoại	Hello, this is Lan from the production department.	Alo, tôi là Lan, bộ phận sản xuất.
+Điện thoại	Could I speak to Mr. Wang, please?	Cho tôi gặp anh Wang được không?
+Điện thoại	He's not available right now. Can I take a message?	Anh ấy hiện không rảnh. Tôi nhắn lại được không?
+Điện thoại	Sorry, the line is bad. Could you repeat that?	Xin lỗi, đường truyền kém. Anh/chị nhắc lại được không?
+Điện thoại	I'll call you back in ten minutes.	Mười phút nữa tôi gọi lại.
+Đào tạo & hướng dẫn	First, turn on the main power. Then, press the start button.	Đầu tiên bật nguồn chính. Sau đó ấn nút khởi động.
+Đào tạo & hướng dẫn	Make sure the part is in the correct position.	Đảm bảo linh kiện ở đúng vị trí.
+Đào tạo & hướng dẫn	Follow the work instruction step by step.	Làm theo hướng dẫn công việc từng bước.
+Đào tạo & hướng dẫn	If the light turns red, stop and call the leader.	Nếu đèn chuyển đỏ, dừng lại và gọi tổ trưởng.
+Đào tạo & hướng dẫn	Try it yourself. I'll watch.	Bạn tự làm thử đi. Tôi sẽ quan sát.
+Đào tạo & hướng dẫn	Do you have any questions so far?	Đến giờ bạn có câu hỏi gì không?
