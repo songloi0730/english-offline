@@ -22,6 +22,11 @@ FILES = {
     "ecdict/ecdict.csv": "https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv",
     # CMUdict (BSD-2) – chỉ dùng khi build để kiểm/bổ sung dấu trọng âm, không đưa vào file HTML
     "cmudict/cmudict.dict": "https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict",
+    # Britfone 3.0.1 (MIT) – phiên âm giọng Anh RP, ưu tiên hơn ECDICT cho các từ có trong đó
+    "britfone/britfone.main.3.0.1.csv": "https://raw.githubusercontent.com/JoseLlarena/Britfone/master/britfone.main.3.0.1.csv",
+    "britfone/LICENSE.txt": "https://raw.githubusercontent.com/JoseLlarena/Britfone/master/LICENSE.txt",
+    # Từ tiếng Việt trong Wiktionary tiếng Anh (kaikki.org, CC BY-SA) – chỉ dùng khi build để đối chiếu nghĩa
+    "kaikki/kaikki.org-dictionary-Vietnamese.jsonl": "https://kaikki.org/dictionary/Vietnamese/kaikki.org-dictionary-Vietnamese.jsonl",
     "ecdict/wordroot.txt": "https://raw.githubusercontent.com/skywind3000/ECDICT/master/wordroot.txt",
     # Tatoeba (CC BY 2.0 FR) – cặp câu Anh–Việt
     "tatoeba/eng-vie_links.tsv.bz2": "https://downloads.tatoeba.org/exports/per_language/eng/eng-vie_links.tsv.bz2",

@@ -263,4 +263,58 @@ def _modern_one(s):
     s = s.replace("ɔ", "ɒ").replace("\0L", "ɔː").replace("\1", "ɪ").replace("\2", "ʊ")
     s = s.replace("ɪː", "iː").replace("ʊː", "uː").replace("", "ɔ").replace("əː", "ɜː")
     s = re.sub(r"(?<=[^aeɔoʊəɒɪ])ɪ$", "i", s)  # âm cuối kiểu happy: /ˈhæpi/
+    s = s.replace("aː", "ɑː")                     # "ˈhaːtwɔːmɪŋ" -> ɑː
+    s = re.sub(r"(^|[ˈˌ])hw", r"\1w", s)          # /hw/ kiểu cũ -> /w/ (wheeze, whirlwind)
+    if s.count("ˈ") >= 2:                         # "ˈʌnˈhelpfʊl": trọng âm chính đầu -> phụ
+        s = s.replace("ˈ", "ˌ", 1)
     return s
+
+
+# ---------------- Britfone (MIT) – phiên âm giọng Anh RP ----------------
+# Britfone ghi "OFFICE, ˈɒ f ɪ s": âm vị cách nhau bằng dấu cách, dấu trọng âm gắn vào NGUYÊN ÂM và dùng ký hiệu âm vị học
+# mới (ɛ ɐ ɹ ɛə). Đổi sang kiểu từ điển học tiếng Anh: e ʌ r eə, dấu trọng âm đặt trước âm tiết.
+BF_MAP = {"ɛ": "e", "ɐ": "ʌ", "ɹ": "r", "ɛə": "eə"}
+BF_VOWELS = {"i", "iː", "ɪ", "e", "æ", "ʌ", "ɑː", "ɒ", "ɔː", "ʊ", "uː", "ɜː", "ə", "eɪ", "aɪ", "ɔɪ", "əʊ", "aʊ", "ɪə", "eə", "ʊə"}
+# Cụm phụ âm được phép đứng đầu âm tiết tiếng Anh (để chia âm tiết theo nguyên tắc phụ âm đầu dài nhất)
+ONSETS2 = {"pl", "pr", "pj", "bl", "br", "bj", "tr", "tw", "tj", "dr", "dw", "dj", "kl", "kr", "kw", "kj", "gl", "gr", "gw", "gj",
+           "fl", "fr", "fj", "θr", "θw", "ʃr", "sp", "st", "sk", "sm", "sn", "sl", "sw", "sf", "sj", "mj", "nj", "lj", "vj", "hj", "tʃr"}
+ONSETS3 = {"spl", "spr", "spj", "str", "stj", "skr", "skw", "skj", "skl"}
+
+
+def load_britfone(path):
+    """{từ thường: [danh sách âm vị đã đổi ký hiệu, …các biến thể]}"""
+    out = {}
+    for line in open(path, encoding="utf-8"):
+        if "," not in line: continue
+        w, _, ph = line.rstrip("\n").partition(", ")
+        w = re.sub(r"\(\d+\)$", "", w.strip()).lower()
+        toks = []
+        for t in ph.split():
+            st = t[0] if t[0] in "ˈˌ" else ""
+            core = t[1:] if st else t
+            toks.append(st + BF_MAP.get(core, core))
+        out.setdefault(w, []).append(toks)
+    return out
+
+
+def britfone_ipa(toks):
+    """['k','ə','m','p','j','ˈuː','t','ə'] -> kəmˈpjuːtə (dấu trọng âm dời về đầu âm tiết)"""
+    seg = [(t[0] if t[0] in "ˈˌ" else "", t.lstrip("ˈˌ")) for t in toks]
+    vow = [i for i, (_, p) in enumerate(seg) if p in BF_VOWELS]
+    out = [p for _, p in seg]
+    marks = {}
+    for k, vi in enumerate(vow):
+        st = seg[vi][0]
+        if not st: continue
+        prev = vow[k - 1] if k else -1
+        cons = [out[i] for i in range(prev + 1, vi)]  # phụ âm giữa nguyên âm trước và nguyên âm này
+        n = 0  # số phụ âm thuộc âm tiết này (phụ âm đầu dài nhất hợp lệ)
+        if k == 0: n = len(cons)
+        else:
+            for m in (3, 2, 1):
+                if len(cons) >= m:
+                    c = "".join(cons[-m:])
+                    if m == 1 and cons[-1] not in ("ŋ",) or (m == 2 and c in ONSETS2) or (m == 3 and c in ONSETS3):
+                        n = m; break
+        marks[vi - n] = st
+    return "".join((marks.get(i, "") + p) for i, p in enumerate(out))

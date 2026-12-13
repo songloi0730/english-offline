@@ -3,7 +3,7 @@
 # python -I build/build_vocab.py   -> data/_gen/vocab.json
 import os, sys, csv, json, re, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dictlib import ROOT, SRC, load_ovdp, parse_ovdp, short_meaning, detail, load_ecdict, parse_exchange, xref_target, modern_ipa, is_xref
+from dictlib import ROOT, SRC, load_ovdp, parse_ovdp, short_meaning, detail, load_ecdict, parse_exchange, xref_target, modern_ipa, is_xref, load_britfone, britfone_ipa
 import xephang
 
 LV = {"A1": 1, "A2": 2, "B1": 3, "B2": 4, "C1": 5, "C2": 6}
@@ -125,6 +125,9 @@ def main():
             if line:
                 w, *ph = line.split(); CMU.setdefault(re.sub(r"\(\d+\)$", "", w), ph)
     n_stress = 0
+    bf_path = os.path.join(SRC, "britfone/britfone.main.3.0.1.csv")
+    BF = load_britfone(bf_path) if os.path.exists(bf_path) else {}
+    n_bf = 0
     print("đọc ECDICT…", flush=True)
     ec = load_ecdict([e["w"] for e in words] + [a for e in words for a in e["alt"]])
     out, dets, missing, n_rank, log = [], [], 0, 0, []
@@ -141,7 +144,16 @@ def main():
             ipa0 = p["ipa"]; p = parse_ovdp(ov.get(tgt) or ov[ovl[tgt.lower()]]); p["ipa"] = ipa0
         r = ec.get(e["w"].lower())
         ipa = modern_ipa((r["phonetic"] if r else "") or p["ipa"]) if " " not in e["w"] else ""
+        bf = BF.get(e["w"].lower()) if " " not in e["w"] else None
         if e["w"] in IPA_FIX: ipa = IPA_FIX[e["w"]]
+        elif bf:  # Britfone (giọng Anh RP, MIT) ưu tiên hơn ECDICT; tối đa 2 cách đọc
+            alts = []
+            for t in bf:
+                x = britfone_ipa(t)
+                if x.count("ˈ") >= 2: x = x.replace("ˈ", "ˌ", 1)  # hai trọng âm chính -> cái đầu là trọng âm phụ
+                if x not in alts: alts.append(x)
+            alts.sort(key=lambda x: "ˈ" not in x)  # dạng đọc mạnh (có trọng âm) trước dạng yếu: to /tuː, tə/
+            ipa = ", ".join(alts[:2]); n_bf += 1
         elif ipa and "ˈ" not in ipa and "," not in ipa:  # từ nhiều âm tiết thiếu dấu trọng âm: CMUdict nhấn âm tiết 1 -> thêm ˈ
             ph = CMU.get(e["w"].lower())
             vs = [x for x in (ph or []) if x[-1].isdigit()]
@@ -190,7 +202,7 @@ def main():
     lv = [sum(1 for x in out if x[2] == l) for l in range(7)]
     open(os.path.join(ROOT, "data/_gen/nghia-doi-thu-tu.tsv"), "w", encoding="utf-8").write("cap\ttu\tnghia_cu\tnghia_moi\n" + "\n".join(sorted(log, key=lambda x: (x.split("\t")[0] == "0", x))))
     print(f"xếp lại nghĩa phổ biến: {n_rank} từ, đổi nghĩa ngắn {len(log)} từ (xem data/_gen/nghia-doi-thu-tu.tsv); sửa tay {len(MAIN)}")
-    print(f"phiên âm: sửa tay {len(IPA_FIX)}, thêm dấu trọng âm theo CMUdict {n_stress}")
+    print(f"phiên âm: sửa tay {len(IPA_FIX)}, Britfone {n_bf}, ECDICT {sum(1 for x in out if x[4]) - n_bf - len(IPA_FIX)} (thêm dấu trọng âm theo CMUdict {n_stress})")
     print(f"CEFR-J+Octanove {n_cefr} mục; thuật ngữ xưởng {n_ws}; bỏ {missing} mục không có nghĩa Việt")
     print("tổng", len(out), "| ngoài CEFR", lv[0], "| A1..C2", lv[1:])
     for b, n in ((1, "NGSL"), (2, "TOEIC"), (4, "NAWL"), (8, "xưởng"), (16, "bất quy tắc")):
