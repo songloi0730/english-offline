@@ -2,6 +2,12 @@
 
 Một file HTML duy nhất (`dist/HocTiengAnh-v1.0.YYMMDD.html`, ~6 MB) để học tiếng Anh khi **không có internet** (xưởng, máy công ty). Mở bằng Chrome/Edge là dùng được, không cần cài gì.
 
+*An offline, single-file HTML app for Vietnamese speakers learning English (CEFR A1–C2 + TOEIC): 10,000+ words with Vietnamese meanings and British IPA, grammar, pronunciation, word families, prepositions, common phrases, graded readings and self-written TOEIC Reading practice. Just open the .html file in Edge or Chrome.*
+
+## Tải về
+
+Vào mục **[Releases](../../releases)**, tải file `HocTiengAnh-v1.0.YYMMDD.html` (~6 MB) của bản mới nhất, chép sang máy (kể cả máy không có internet) rồi mở bằng Edge hoặc Chrome. Tiến độ học lưu trong trình duyệt của máy đó, riêng cho từng người học.
+
 ## Có gì bên trong
 
 | Tab | Nội dung |
@@ -68,6 +74,12 @@ Sửa nội dung: `data/ngu-phap.tsv`, `data/mau-cau-xuong.tsv`, `data/bai-doc/{
 | Đề mẫu miễn phí chính thức (Cambridge A2 Key/B1 Preliminary, mẫu ETS/IELTS) | ⏳ để vòng sau | Chủ dự án chọn "tự soạn trước, đề mẫu sau"; cách làm sẽ giống bản HSK (PDF + phiếu tự chấm) |
 
 Quy đổi điểm: bảng ETS TOEIC–CEFR (điểm tối thiểu từng phần), thông báo đổi thang TOEFL iBT 2026 của ETS, IELTS–CEFR, Cambridge English Scale, Thông tư 01/2014/TT-BGDĐT. Nơi tiếp nhận hồ sơ có thể dùng bảng riêng.
+
+## Giấy phép
+
+- **Mã nguồn** (`build/`): MIT — xem `LICENSE`.
+- **Nội dung tự soạn** (`data/`: bài đọc, ngữ pháp, đề luyện, nghĩa sửa tay…): CC BY-SA 4.0.
+- **File HTML phát hành** chứa dữ liệu của các nguồn trong bảng trên (CC BY-SA 4.0 / GPL / CC BY 2.0 FR / MIT) nên tuân theo giấy phép của chúng: được chia sẻ, chỉnh sửa, kể cả thương mại, miễn là ghi nguồn và chia sẻ cùng giấy phép.
 
 ## Lưu ý
 - 71 mục C1–C2 của CEFR-J bị bỏ vì không tìm được nghĩa Việt; trạng từ -ly thiếu nghĩa được suy từ tính từ gốc ("một cách …") nên đôi khi chưa sát.

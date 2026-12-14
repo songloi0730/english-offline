@@ -514,8 +514,9 @@ VIEWS.home = () => {
       <li>Cấp CEFR của từ A1–B2 và danh mục ngữ pháp: <i>CEFR-J Wordlist / Grammar Profile</i> (Tono Laboratory, Tokyo University of Foreign Studies – dùng miễn phí, ghi nguồn; github.com/openlanguageprofiles/olp-en-cefrj). C1–C2: <i>Octanove Vocabulary Profile</i> (CC BY-SA 4.0).</li>
       <li>Danh sách tần suất: <i>NGSL 1.2, TSL 1.2 (TOEIC Service List), NAWL 1.2</i> – Browne, Culligan & Phillips, newgeneralservicelist.com (CC BY-SA 4.0).</li>
       <li>Nghĩa tiếng Việt: từ điển Anh–Việt của dự án từ điển tiếng Việt mở (OVDP/FVDP, giấy phép GPL) – là từ điển chung, nghĩa đầu đôi khi chưa sát; ngữ cảnh nhà máy xem dòng "Trong xưởng".</li>
-      <li>Phiên âm, dạng biến đổi: <i>ECDICT</i> (MIT), đã đổi sang ký hiệu IPA thông dụng (giọng Anh). Câu ví dụ: <i>Tatoeba</i> (CC BY 2.0 FR) – bản dịch Việt do cộng đồng đóng góp, có câu chưa sát.</li>
-      <li>Thuật ngữ xưởng: bộ thuật ngữ của dự án Từ điển xưởng offline. Bài đọc, giải thích ngữ pháp, mẫu câu, đề luyện TOEIC: <b>tự soạn</b> (không chép đề thi thật).</li></ul>
+      <li>Phiên âm: <i>Britfone</i> (Jose Llarena, MIT; giọng Anh RP; github.com/JoseLlarena/Britfone), từ còn thiếu lấy từ <i>ECDICT</i> (skywind3000, MIT) và đổi sang ký hiệu IPA thông dụng. Dạng biến đổi, tần suất, tiền tố/hậu tố/gốc từ: <i>ECDICT</i>. Câu ví dụ: <i>Tatoeba</i> (CC BY 2.0 FR) – bản dịch Việt do cộng đồng đóng góp, có câu chưa sát.</li>
+      <li>Thuật ngữ xưởng: bộ thuật ngữ của dự án Từ điển xưởng offline (CC BY-SA 4.0). Bài đọc, giải thích ngữ pháp, mẫu câu, đề luyện TOEIC: <b>tự soạn</b> (không chép đề thi thật).</li>
+      <li>File này chứa dữ liệu của các nguồn trên nên được chia sẻ, chỉnh sửa theo giấy phép của chúng (CC BY-SA 4.0 / GPL / MIT): ghi nguồn và chia sẻ cùng giấy phép. Mã nguồn: github.com/songloi0730/english-offline (MIT).</li></ul>
     <span class="muted">Dữ liệu tạo ngày ${D.built}.</span><span class="au"> Tác giả: songloi0730 và AI.</span></div>`;
   const sb = $("#stdBox"), fill = () => { if (sb.open && !$("#stdBody").innerHTML) $("#stdBody").innerHTML = stdHtml(); };
   fill(); sb.ontoggle = () => { store.set("stdOpen", sb.open); fill(); };  // chỉ dựng bảng khi mở
